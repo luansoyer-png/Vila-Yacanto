@@ -1,0 +1,2766 @@
+[
+  {
+    "Id": "mod_rec_fund_madeira",
+    "Name": "Fundação de Madeira",
+    "Category": "Construção",
+    "Description": "Base elevada de palafita amazônica.",
+    "OutputItemId": "mod_fundacao_madeira",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_piso_madeira",
+    "Name": "Piso de Madeira Regional",
+    "Category": "Construção",
+    "Description": "Assoalho de tábuas encaixadas.",
+    "OutputItemId": "mod_piso_madeira",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_parede_madeira",
+    "Name": "Parede de Madeira",
+    "Category": "Construção",
+    "Description": "Parede modular de toras regionais.",
+    "OutputItemId": "mod_parede_madeira",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_porta_simples",
+    "Name": "Porta Simples de Madeira",
+    "Category": "Construção",
+    "Description": "Abre fisicamente ao atravessar (sem teleporte!).",
+    "OutputItemId": "mod_porta_simples",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_janela_madeira",
+    "Name": "Janela de Madeira",
+    "Category": "Construção",
+    "Description": "Janela rústica encaixável em paredes.",
+    "OutputItemId": "mod_janela_madeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_telhado_palha",
+    "Name": "Telhado de Palha Amazônica",
+    "Category": "Construção",
+    "Description": "Cobertura tradicional de palha trançada.",
+    "OutputItemId": "mod_telhado_palha",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "palha",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_piso_barro",
+    "Name": "Piso de Barro Compactado",
+    "Category": "Construção",
+    "Description": "Piso amazônico de barro batido.",
+    "OutputItemId": "mod_piso_barro",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "barro",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_parede_barro",
+    "Name": "Parede de Barro e Taipa",
+    "Category": "Construção",
+    "Description": "Parede fresca de barro com trama de madeira.",
+    "OutputItemId": "mod_parede_barro",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "barro",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "madeira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_parede_tabuas",
+    "Name": "Parede de Tábuas",
+    "Category": "Construção",
+    "Description": "Parede modular de tábuas serradas.",
+    "OutputItemId": "mod_parede_tabuas",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_janela_venez",
+    "Name": "Janela com Veneziana",
+    "Category": "Construção",
+    "Description": "Janela ventilada para o clima amazônico.",
+    "OutputItemId": "mod_janela_veneziana",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 5,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_porta_ref",
+    "Name": "Porta Reforçada",
+    "Category": "Construção",
+    "Description": "Porta pesada de madeira e ferro.",
+    "OutputItemId": "mod_porta_reforcada",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 5,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "pedra",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_pilar_madeira",
+    "Name": "Pilar de Madeira",
+    "Category": "Construção",
+    "Description": "Coluna estrutural para sustentar telhados.",
+    "OutputItemId": "mod_pilar_madeira",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_viga_horiz",
+    "Name": "Viga Horizontal",
+    "Category": "Construção",
+    "Description": "Viga de sustentação superior.",
+    "OutputItemId": "mod_viga_horizontal",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "viga",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "madeira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_escada",
+    "Name": "Escada de Acesso",
+    "Category": "Construção",
+    "Description": "Degraus para entrada e varanda.",
+    "OutputItemId": "mod_escada",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "madeira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_varanda",
+    "Name": "Deck de Varanda",
+    "Category": "Construção",
+    "Description": "Piso ventilado de varanda amazônica.",
+    "OutputItemId": "mod_varanda",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_telhado_madeira",
+    "Name": "Telhado de Madeira",
+    "Category": "Construção",
+    "Description": "Telhado resistente de madeira.",
+    "OutputItemId": "mod_telhado_madeira",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 7,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "madeira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_telhado_telhas",
+    "Name": "Telhado de Telhas de Barro",
+    "Category": "Construção",
+    "Description": "Cobertura cerâmica cozida no forno.",
+    "OutputItemId": "mod_telhado_telhas",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tijolo_queimado",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "argila",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_parede_tijolo",
+    "Name": "Parede de Tijolos Queimados",
+    "Category": "Construção",
+    "Description": "Alvenaria resistente de tijolos artesanais.",
+    "OutputItemId": "mod_parede_tijolo",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 5,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tijolo_queimado",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "barro",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_fund_pedra",
+    "Name": "Fundação de Pedra",
+    "Category": "Construção",
+    "Description": "Base sólida de pedra e alvenaria.",
+    "OutputItemId": "mod_fundacao_pedra",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Mineracao",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "pedra",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "barro",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "mod_rec_piso_pedra",
+    "Name": "Piso de Pedra",
+    "Category": "Construção",
+    "Description": "Lajotas de pedra talhada.",
+    "OutputItemId": "mod_piso_pedra",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Mineracao",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "pedra",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_piso_ipe_amarelo",
+    "Name": "Chão de Ipê-Amarelo",
+    "Category": "Construção",
+    "Description": "Piso modular com textura autêntica de Ipê-Amarelo.",
+    "OutputItemId": "mod_piso_ipe_amarelo",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_amarelo",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_parede_ipe_amarelo",
+    "Name": "Parede de Ipê-Amarelo",
+    "Category": "Construção",
+    "Description": "Parede modular completa em madeira de Ipê-Amarelo.",
+    "OutputItemId": "mod_parede_ipe_amarelo",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_amarelo",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_pporta_ipe_amarelo",
+    "Name": "Vão de Porta (Ipê-Amarelo)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para porta em Ipê-Amarelo.",
+    "OutputItemId": "mod_parede_porta_ipe_amarelo",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_amarelo",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_pjanela_ipe_amarelo",
+    "Name": "Vão de Janela (Ipê-Amarelo)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para janela em Ipê-Amarelo.",
+    "OutputItemId": "mod_parede_janela_ipe_amarelo",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_amarelo",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_porta_ipe_amarelo",
+    "Name": "Porta de Ipê-Amarelo",
+    "Category": "Construção",
+    "Description": "Porta funcional (abre e fecha) em Ipê-Amarelo.",
+    "OutputItemId": "mod_porta_ipe_amarelo",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_amarelo",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_janela_ipe_amarelo",
+    "Name": "Janela de Ipê-Amarelo",
+    "Category": "Construção",
+    "Description": "Janela com acabamento em Ipê-Amarelo.",
+    "OutputItemId": "mod_janela_ipe_amarelo",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_amarelo",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_ipe_amarelo",
+    "Name": "Telhado de Ipê-Amarelo",
+    "Category": "Construção",
+    "Description": "Cobertura principal de madeira de Ipê-Amarelo.",
+    "OutputItemId": "mod_telhado_ipe_amarelo",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_amarelo",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_i_ipe_amarelo",
+    "Name": "Cumeeira / Inclinado (Ipê-Amarelo)",
+    "Category": "Construção",
+    "Description": "Telhado inclinado e acabamento em Ipê-Amarelo.",
+    "OutputItemId": "mod_telhado_incl_ipe_amarelo",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_amarelo",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_piso_mangueira",
+    "Name": "Chão de Mangueira",
+    "Category": "Construção",
+    "Description": "Piso modular com textura autêntica de Mangueira.",
+    "OutputItemId": "mod_piso_mangueira",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_mangueira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_parede_mangueira",
+    "Name": "Parede de Mangueira",
+    "Category": "Construção",
+    "Description": "Parede modular completa em madeira de Mangueira.",
+    "OutputItemId": "mod_parede_mangueira",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_mangueira",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_pporta_mangueira",
+    "Name": "Vão de Porta (Mangueira)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para porta em Mangueira.",
+    "OutputItemId": "mod_parede_porta_mangueira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_mangueira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_pjanela_mangueira",
+    "Name": "Vão de Janela (Mangueira)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para janela em Mangueira.",
+    "OutputItemId": "mod_parede_janela_mangueira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_mangueira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_porta_mangueira",
+    "Name": "Porta de Mangueira",
+    "Category": "Construção",
+    "Description": "Porta funcional (abre e fecha) em Mangueira.",
+    "OutputItemId": "mod_porta_mangueira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_mangueira",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_janela_mangueira",
+    "Name": "Janela de Mangueira",
+    "Category": "Construção",
+    "Description": "Janela com acabamento em Mangueira.",
+    "OutputItemId": "mod_janela_mangueira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_mangueira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_mangueira",
+    "Name": "Telhado de Mangueira",
+    "Category": "Construção",
+    "Description": "Cobertura principal de madeira de Mangueira.",
+    "OutputItemId": "mod_telhado_mangueira",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_mangueira",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_i_mangueira",
+    "Name": "Cumeeira / Inclinado (Mangueira)",
+    "Category": "Construção",
+    "Description": "Telhado inclinado e acabamento em Mangueira.",
+    "OutputItemId": "mod_telhado_incl_mangueira",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_mangueira",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_piso_coqueiro",
+    "Name": "Chão de Coqueiro",
+    "Category": "Construção",
+    "Description": "Piso modular com textura autêntica de Coqueiro.",
+    "OutputItemId": "mod_piso_coqueiro",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_coqueiro",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_parede_coqueiro",
+    "Name": "Parede de Coqueiro",
+    "Category": "Construção",
+    "Description": "Parede modular completa em madeira de Coqueiro.",
+    "OutputItemId": "mod_parede_coqueiro",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_coqueiro",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_pporta_coqueiro",
+    "Name": "Vão de Porta (Coqueiro)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para porta em Coqueiro.",
+    "OutputItemId": "mod_parede_porta_coqueiro",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_coqueiro",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_pjanela_coqueiro",
+    "Name": "Vão de Janela (Coqueiro)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para janela em Coqueiro.",
+    "OutputItemId": "mod_parede_janela_coqueiro",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_coqueiro",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_porta_coqueiro",
+    "Name": "Porta de Coqueiro",
+    "Category": "Construção",
+    "Description": "Porta funcional (abre e fecha) em Coqueiro.",
+    "OutputItemId": "mod_porta_coqueiro",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_coqueiro",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_janela_coqueiro",
+    "Name": "Janela de Coqueiro",
+    "Category": "Construção",
+    "Description": "Janela com acabamento em Coqueiro.",
+    "OutputItemId": "mod_janela_coqueiro",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_coqueiro",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_coqueiro",
+    "Name": "Telhado de Coqueiro",
+    "Category": "Construção",
+    "Description": "Cobertura principal de madeira de Coqueiro.",
+    "OutputItemId": "mod_telhado_coqueiro",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_coqueiro",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_i_coqueiro",
+    "Name": "Cumeeira / Inclinado (Coqueiro)",
+    "Category": "Construção",
+    "Description": "Telhado inclinado e acabamento em Coqueiro.",
+    "OutputItemId": "mod_telhado_incl_coqueiro",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_coqueiro",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_piso_jabuticabeira",
+    "Name": "Chão de Jabuticabeira",
+    "Category": "Construção",
+    "Description": "Piso modular com textura autêntica de Jabuticabeira.",
+    "OutputItemId": "mod_piso_jabuticabeira",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_jabuticabeira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_parede_jabuticabeira",
+    "Name": "Parede de Jabuticabeira",
+    "Category": "Construção",
+    "Description": "Parede modular completa em madeira de Jabuticabeira.",
+    "OutputItemId": "mod_parede_jabuticabeira",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_jabuticabeira",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_pporta_jabuticabeira",
+    "Name": "Vão de Porta (Jabuticabeira)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para porta em Jabuticabeira.",
+    "OutputItemId": "mod_parede_porta_jabuticabeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_jabuticabeira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_pjanela_jabuticabeira",
+    "Name": "Vão de Janela (Jabuticabeira)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para janela em Jabuticabeira.",
+    "OutputItemId": "mod_parede_janela_jabuticabeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_jabuticabeira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_porta_jabuticabeira",
+    "Name": "Porta de Jabuticabeira",
+    "Category": "Construção",
+    "Description": "Porta funcional (abre e fecha) em Jabuticabeira.",
+    "OutputItemId": "mod_porta_jabuticabeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_jabuticabeira",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_janela_jabuticabeira",
+    "Name": "Janela de Jabuticabeira",
+    "Category": "Construção",
+    "Description": "Janela com acabamento em Jabuticabeira.",
+    "OutputItemId": "mod_janela_jabuticabeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_jabuticabeira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_jabuticabeira",
+    "Name": "Telhado de Jabuticabeira",
+    "Category": "Construção",
+    "Description": "Cobertura principal de madeira de Jabuticabeira.",
+    "OutputItemId": "mod_telhado_jabuticabeira",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_jabuticabeira",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_i_jabuticabeira",
+    "Name": "Cumeeira / Inclinado (Jabuticabeira)",
+    "Category": "Construção",
+    "Description": "Telhado inclinado e acabamento em Jabuticabeira.",
+    "OutputItemId": "mod_telhado_incl_jabuticabeira",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_jabuticabeira",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_piso_ipe_roxo",
+    "Name": "Chão de Ipê-Roxo",
+    "Category": "Construção",
+    "Description": "Piso modular com textura autêntica de Ipê-Roxo.",
+    "OutputItemId": "mod_piso_ipe_roxo",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 8,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_roxo",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_parede_ipe_roxo",
+    "Name": "Parede de Ipê-Roxo",
+    "Category": "Construção",
+    "Description": "Parede modular completa em madeira de Ipê-Roxo.",
+    "OutputItemId": "mod_parede_ipe_roxo",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 8,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_roxo",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_pporta_ipe_roxo",
+    "Name": "Vão de Porta (Ipê-Roxo)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para porta em Ipê-Roxo.",
+    "OutputItemId": "mod_parede_porta_ipe_roxo",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 8,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_roxo",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_pjanela_ipe_roxo",
+    "Name": "Vão de Janela (Ipê-Roxo)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para janela em Ipê-Roxo.",
+    "OutputItemId": "mod_parede_janela_ipe_roxo",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 8,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_roxo",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_porta_ipe_roxo",
+    "Name": "Porta de Ipê-Roxo",
+    "Category": "Construção",
+    "Description": "Porta funcional (abre e fecha) em Ipê-Roxo.",
+    "OutputItemId": "mod_porta_ipe_roxo",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 8,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_roxo",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_janela_ipe_roxo",
+    "Name": "Janela de Ipê-Roxo",
+    "Category": "Construção",
+    "Description": "Janela com acabamento em Ipê-Roxo.",
+    "OutputItemId": "mod_janela_ipe_roxo",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 8,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_roxo",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_ipe_roxo",
+    "Name": "Telhado de Ipê-Roxo",
+    "Category": "Construção",
+    "Description": "Cobertura principal de madeira de Ipê-Roxo.",
+    "OutputItemId": "mod_telhado_ipe_roxo",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 8,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_roxo",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_i_ipe_roxo",
+    "Name": "Cumeeira / Inclinado (Ipê-Roxo)",
+    "Category": "Construção",
+    "Description": "Telhado inclinado e acabamento em Ipê-Roxo.",
+    "OutputItemId": "mod_telhado_incl_ipe_roxo",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 8,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_roxo",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_piso_pau_brasil",
+    "Name": "Chão de Pau-Brasil",
+    "Category": "Construção",
+    "Description": "Piso modular com textura autêntica de Pau-Brasil.",
+    "OutputItemId": "mod_piso_pau_brasil",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 9,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_pau_brasil",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_parede_pau_brasil",
+    "Name": "Parede de Pau-Brasil",
+    "Category": "Construção",
+    "Description": "Parede modular completa em madeira de Pau-Brasil.",
+    "OutputItemId": "mod_parede_pau_brasil",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 9,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_pau_brasil",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "rec_pporta_pau_brasil",
+    "Name": "Vão de Porta (Pau-Brasil)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para porta em Pau-Brasil.",
+    "OutputItemId": "mod_parede_porta_pau_brasil",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 9,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_pau_brasil",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_pjanela_pau_brasil",
+    "Name": "Vão de Janela (Pau-Brasil)",
+    "Category": "Construção",
+    "Description": "Parede com abertura para janela em Pau-Brasil.",
+    "OutputItemId": "mod_parede_janela_pau_brasil",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 9,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_pau_brasil",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_porta_pau_brasil",
+    "Name": "Porta de Pau-Brasil",
+    "Category": "Construção",
+    "Description": "Porta funcional (abre e fecha) em Pau-Brasil.",
+    "OutputItemId": "mod_porta_pau_brasil",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 9,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_pau_brasil",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_janela_pau_brasil",
+    "Name": "Janela de Pau-Brasil",
+    "Category": "Construção",
+    "Description": "Janela com acabamento em Pau-Brasil.",
+    "OutputItemId": "mod_janela_pau_brasil",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 9,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_pau_brasil",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_pau_brasil",
+    "Name": "Telhado de Pau-Brasil",
+    "Category": "Construção",
+    "Description": "Cobertura principal de madeira de Pau-Brasil.",
+    "OutputItemId": "mod_telhado_pau_brasil",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 9,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_pau_brasil",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "rec_telhado_i_pau_brasil",
+    "Name": "Cumeeira / Inclinado (Pau-Brasil)",
+    "Category": "Construção",
+    "Description": "Telhado inclinado e acabamento em Pau-Brasil.",
+    "OutputItemId": "mod_telhado_incl_pau_brasil",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 9,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_pau_brasil",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "mat_tabua",
+    "Name": "Tábuas de Madeira (x2)",
+    "Category": "Carpintaria",
+    "Description": "Tábuas serradas para pisos, paredes e móveis.",
+    "OutputItemId": "tabua",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "craft_caixa",
+    "Name": "Caixa de Armazenamento",
+    "Category": "Carpintaria",
+    "Description": "Caixote de madeira (12 slots).",
+    "OutputItemId": "item_caixa",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 6
+      }
+    ]
+  },
+  {
+    "Id": "craft_cerca",
+    "Name": "Cerca de Madeira",
+    "Category": "Carpintaria",
+    "Description": "Cerca rural para delimitar áreas.",
+    "OutputItemId": "item_cerca",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "craft_barril",
+    "Name": "Barril de Madeira",
+    "Category": "Carpintaria",
+    "Description": "Barril oficial de armazenamento (12 slots).",
+    "OutputItemId": "item_barril",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 12
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "craft_bau",
+    "Name": "Baú de Madeira",
+    "Category": "Carpintaria",
+    "Description": "Baú reforçado com 12 slots.",
+    "OutputItemId": "item_bau",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 10
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "craft_banco",
+    "Name": "Banco de Madeira",
+    "Category": "Carpintaria",
+    "Description": "Banco rústico para varanda ou jardim.",
+    "OutputItemId": "item_banco",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 8
+      }
+    ]
+  },
+  {
+    "Id": "craft_mesa",
+    "Name": "Mesa de Madeira",
+    "Category": "Carpintaria",
+    "Description": "Mesa resistente para o interior da casa.",
+    "OutputItemId": "item_mesa",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 12
+      }
+    ]
+  },
+  {
+    "Id": "craft_cadeira",
+    "Name": "Cadeira de Madeira",
+    "Category": "Carpintaria",
+    "Description": "Cadeira artesanal com fibras vegetais.",
+    "OutputItemId": "item_cadeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "craft_portao",
+    "Name": "Portão de Madeira",
+    "Category": "Carpintaria",
+    "Description": "Portão atravessável para cercados.",
+    "OutputItemId": "item_portao",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "craft_cama",
+    "Name": "Cama Simples Amazônica",
+    "Category": "Carpintaria",
+    "Description": "Cama rústica para descansar e salvar.",
+    "OutputItemId": "item_cama",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "palha",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "craft_prateleira",
+    "Name": "Prateleira / Armário",
+    "Category": "Carpintaria",
+    "Description": "Estante de madeira com 12 slots.",
+    "OutputItemId": "item_prateleira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 5,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 8
+      },
+      {
+        "ItemId": "tabua",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mat_viga",
+    "Name": "Viga Estrutural",
+    "Category": "Carpintaria",
+    "Description": "Viga robusta de sustentação.",
+    "OutputItemId": "viga",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "craft_station_carpintaria",
+    "Name": "Bancada de Carpintaria",
+    "Category": "Carpintaria",
+    "Description": "Estação especializada de marcenaria.",
+    "OutputItemId": "station_carpintaria",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 10
+      },
+      {
+        "ItemId": "pedra",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "rec_reclaimed_paubrasil",
+    "Name": "Madeira Reaproveitada de Pau-Brasil",
+    "Category": "Carpintaria",
+    "Description": "Recupera madeira nobre de troncos caídos sem cortar árvores protegidas!",
+    "OutputItemId": "madeira_pau_brasil",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 8,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "agr_semente_nabo",
+    "Name": "Produzir Sementes de Nabo (x3)",
+    "Category": "Agricultura",
+    "Description": "Extrai sementes selecionadas de um nabo colhido.",
+    "OutputItemId": "semente_nabo",
+    "OutputQuantity": 3,
+    "RequiredSkill": "Agricultura",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "nabo",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "agr_semente_tomate",
+    "Name": "Produzir Sementes de Tomate (x3)",
+    "Category": "Agricultura",
+    "Description": "Extrai sementes de tomate serrano.",
+    "OutputItemId": "semente_tomate",
+    "OutputQuantity": 3,
+    "RequiredSkill": "Agricultura",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tomate",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "craft_composteira",
+    "Name": "Composteira Orgânica",
+    "Category": "Agricultura",
+    "Description": "Recicla folhas e fibras em adubo natural.",
+    "OutputItemId": "item_composteira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Agricultura",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 8
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "agr_semente_milho",
+    "Name": "Produzir Sementes de Milho (x3)",
+    "Category": "Agricultura",
+    "Description": "Seleciona grãos dourados para plantio.",
+    "OutputItemId": "semente_milho",
+    "OutputQuantity": 3,
+    "RequiredSkill": "Agricultura",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "milho",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "craft_caixa_plantio",
+    "Name": "Caixa de Plantio Elevada",
+    "Category": "Agricultura",
+    "Description": "Canteiro agrícola de madeira e barro.",
+    "OutputItemId": "item_caixa_plantio",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Agricultura",
+    "RequiredLevel": 5,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "barro",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "agr_semente_abobora",
+    "Name": "Produzir Sementes de Abóbora (x3)",
+    "Category": "Agricultura",
+    "Description": "Cultivo avançado de abóbora imperial.",
+    "OutputItemId": "semente_abobora",
+    "OutputQuantity": 3,
+    "RequiredSkill": "Agricultura",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "abobora",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "craft_secador",
+    "Name": "Secador Agrícola de Palha",
+    "Category": "Agricultura",
+    "Description": "Estrutura para secar fibras e folhas.",
+    "OutputItemId": "item_secador",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Agricultura",
+    "RequiredLevel": 8,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "pec_palha_forragem",
+    "Name": "Forragem & Ninho de Palha",
+    "Category": "Pecuária",
+    "Description": "Feixe de palha macia para alimentar e acomodar animais.",
+    "OutputItemId": "palha",
+    "OutputQuantity": 3,
+    "RequiredSkill": "Pecuaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "fibra",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "craft_abrigo_animais",
+    "Name": "Abrigo Amazônico para Animais",
+    "Category": "Pecuária",
+    "Description": "Cobertura de palha protegendo animais da chuva.",
+    "OutputItemId": "item_abrigo_animais",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Pecuaria",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 10
+      },
+      {
+        "ItemId": "palha",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "craft_galinheiro",
+    "Name": "Galinheiro Amazônico",
+    "Category": "Pecuária",
+    "Description": "Estrutura elevada para criação de galinhas e patos.",
+    "OutputItemId": "item_galinheiro",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Pecuaria",
+    "RequiredLevel": 5,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 10
+      },
+      {
+        "ItemId": "palha",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "pes_cesto_pesca",
+    "Name": "Cesto de Pescador",
+    "Category": "Pesca",
+    "Description": "Cesto trançado para guardar peixes e iscas.",
+    "OutputItemId": "item_cesto",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Pesca",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "fibra",
+        "Quantity": 5
+      }
+    ]
+  },
+  {
+    "Id": "pes_rede_secagem",
+    "Name": "Varal de Redes Ribeirinho",
+    "Category": "Pesca",
+    "Description": "Estrutura de apoio para pesca artesanal.",
+    "OutputItemId": "item_secador",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Pesca",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 5
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "craft_bancada",
+    "Name": "Bancada de Crafting",
+    "Category": "Artesanato",
+    "Description": "Bancada principal de fabricação.",
+    "OutputItemId": "item_bancada_crafting",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 10
+      },
+      {
+        "ItemId": "pedra",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mat_barro",
+    "Name": "Barro Preparado (x2)",
+    "Category": "Artesanato",
+    "Description": "Mistura de argila e fibras para alvenaria.",
+    "OutputItemId": "barro",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "argila",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "craft_station_barro",
+    "Name": "Área de Preparação do Barro",
+    "Category": "Artesanato",
+    "Description": "Produz barro em quantidade com água.",
+    "OutputItemId": "station_barro",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "argila",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "pedra",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "craft_station_molde",
+    "Name": "Molde de Tijolos",
+    "Category": "Artesanato",
+    "Description": "Molda barro em tijolos crus secando ao sol.",
+    "OutputItemId": "station_molde",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 8
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "craft_luminaria",
+    "Name": "Luminária Artesanal",
+    "Category": "Artesanato",
+    "Description": "Luminária aconchegante para interiores.",
+    "OutputItemId": "item_luminaria",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "argila",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "mat_telha_palha",
+    "Name": "Cobertura Trançada de Palha",
+    "Category": "Artesanato",
+    "Description": "Módulos impermeáveis para telhados.",
+    "OutputItemId": "telha_palha",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 5,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "palha",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "craft_station_forno",
+    "Name": "Forno de Queima & Fundição",
+    "Category": "Forja",
+    "Description": "Queima tijolos e processa materiais em alta temperatura.",
+    "OutputItemId": "station_forno",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Forja",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "pedra",
+        "Quantity": 10
+      },
+      {
+        "ItemId": "barro",
+        "Quantity": 6
+      },
+      {
+        "ItemId": "argila",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "for_tijolo_rapido",
+    "Name": "Fornada de Tijolos Queimados (x2)",
+    "Category": "Forja",
+    "Description": "Queima direta de tijolos crus com carvão de madeira.",
+    "OutputItemId": "tijolo_queimado",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Forja",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tijolo_cru",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "madeira",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "for_cal",
+    "Name": "Cal Artesanal de Conchas",
+    "Category": "Forja",
+    "Description": "Calcinação para argamassa e alvenaria.",
+    "OutputItemId": "cal",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Forja",
+    "RequiredLevel": 5,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "pedra",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "madeira",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "craft_poste",
+    "Name": "Poste de Ferro e Madeira",
+    "Category": "Forja",
+    "Description": "Iluminação externa para caminhos.",
+    "OutputItemId": "item_poste",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Forja",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "pedra",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "min_britar_areia",
+    "Name": "Britar Rocha em Areia (x2)",
+    "Category": "Mineração",
+    "Description": "Tritura pedras brutas em areia fina.",
+    "OutputItemId": "areia",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Mineracao",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "pedra",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "min_coluna_pedra",
+    "Name": "Coluna de Pedra Talhada",
+    "Category": "Mineração",
+    "Description": "Coluna estrutural de rocha maciça.",
+    "OutputItemId": "mod_coluna_pedra",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Mineracao",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "pedra",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "min_refinar_ferro",
+    "Name": "Purificar Veio de Ferro",
+    "Category": "Mineração",
+    "Description": "Concentra minérios de cobre em ferro bruto.",
+    "OutputItemId": "minerio_ferro",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Mineracao",
+    "RequiredLevel": 6,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "minerio_cobre",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "craft_tocha",
+    "Name": "Tocha Amazônica (x2)",
+    "Category": "Outros",
+    "Description": "Tocha de resina e madeira para iluminação.",
+    "OutputItemId": "item_tocha",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Coleta",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "craft_placa",
+    "Name": "Placa de Trilha e Rastreamento",
+    "Category": "Outros",
+    "Description": "Sinaliza trilhas de coleta e caça na floresta.",
+    "OutputItemId": "item_placa",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Caca",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "out_cipo_trancado",
+    "Name": "Corda de Cipó Amazônico",
+    "Category": "Outros",
+    "Description": "Trança fibras vegetais em cipó resistente.",
+    "OutputItemId": "cipo",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Coleta",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "fibra",
+        "Quantity": 3
+      }
+    ]
+  },
+  {
+    "Id": "craft_deposito",
+    "Name": "Depósito de Suprimentos e Caça",
+    "Category": "Outros",
+    "Description": "Galpão de armazenamento (12 slots).",
+    "OutputItemId": "item_deposito",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Caca",
+    "RequiredLevel": 4,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "tabua",
+        "Quantity": 10
+      },
+      {
+        "ItemId": "pedra",
+        "Quantity": 4
+      }
+    ]
+  },
+  {
+    "Id": "caca_arco_simples",
+    "Name": "Arco Simples",
+    "Category": "Artesanato",
+    "Description": "Arco artesanal de madeira, fibra vegetal e cipó para caça.",
+    "OutputItemId": "tool_arco_simples",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Caca",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 5
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "caca_flechas_pena",
+    "Name": "Flechas de Caça (x5)",
+    "Category": "Artesanato",
+    "Description": "Flechas balanceadas com ponta de pedra e emplumação de pena.",
+    "OutputItemId": "item_flecha",
+    "OutputQuantity": 5,
+    "RequiredSkill": "Caca",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "pedra",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "pena",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "caca_flechas_rusticas",
+    "Name": "Flechas Rústicas (x3)",
+    "Category": "Artesanato",
+    "Description": "Flechas iniciais de madeira, pedra e fibra vegetal.",
+    "OutputItemId": "item_flecha",
+    "OutputQuantity": 3,
+    "RequiredSkill": "Caca",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "pedra",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "caca_arco_reforcado",
+    "Name": "Arco Reforçado de Ipê",
+    "Category": "Artesanato",
+    "Description": "Arco superior de Ipê-Amarelo e couro com maior alcance e dano.",
+    "OutputItemId": "tool_arco_reforcado",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Caca",
+    "RequiredLevel": 3,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "madeira_ipe_amarelo",
+        "Quantity": 5
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "cipo",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "pele",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "caca_assado_amazonico",
+    "Name": "Assado Amazônico",
+    "Category": "Outros",
+    "Description": "Carne de caça assada na lenha (+95 Energia).",
+    "OutputItemId": "assado_amazonico",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Caca",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "carne",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "madeira",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "pec_omelete_caipira",
+    "Name": "Omelete Caipira",
+    "Category": "Pecuária",
+    "Description": "Omelete nutritiva preparada com ovos frescos (+78 Energia).",
+    "OutputItemId": "omelete_caipira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Pecuaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "ovo_comum",
+        "Quantity": 2
+      }
+    ]
+  },
+  {
+    "Id": "art_bolsa_couro",
+    "Name": "Aljava e Bolsa de Couro",
+    "Category": "Artesanato",
+    "Description": "Aljava artesanal costurada com couro, fibras e osso.",
+    "OutputItemId": "bolsa_couro",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 2,
+    "RequiredStation": "",
+    "Ingredients": [
+      {
+        "ItemId": "pele",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "fibra",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "osso",
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "Id": "surv_fogueira",
+    "Name": "Fogueira de Acampamento",
+    "Category": "Sobrevivência",
+    "Description": "Fogueira com pedras e lenha. Ilumina à noite e assa carne crua em Carne Assada.",
+    "OutputItemId": "item_fogueira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 5 },
+      { "ItemId": "pedra", "Quantity": 6 },
+      { "ItemId": "fibra", "Quantity": 2 }
+    ]
+  },
+  {
+    "Id": "surv_cantil_couro",
+    "Name": "Cantil de Couro",
+    "Category": "Sobrevivência",
+    "Description": "Recipiente portátil de couro que armazena até 4 doses de água fresca.",
+    "OutputItemId": "item_cantil_couro",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "pele", "Quantity": 2 },
+      { "ItemId": "fibra", "Quantity": 2 },
+      { "ItemId": "madeira", "Quantity": 1 }
+    ]
+  },
+  {
+    "Id": "mov_cama_rural",
+    "Name": "Cama Rural de Madeira",
+    "Category": "Móveis",
+    "Description": "Cama artesanal de madeira com colcha xadrez vermelha.",
+    "OutputItemId": "item_cama_rural",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 8 },
+      { "ItemId": "fibra", "Quantity": 4 }
+    ]
+  },
+  {
+    "Id": "mov_mesa_madeira",
+    "Name": "Mesa de Jantar Rural",
+    "Category": "Móveis",
+    "Description": "Mesa de madeira com toalha xadrez artesanal.",
+    "OutputItemId": "item_mesa_madeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 6 },
+      { "ItemId": "fibra", "Quantity": 2 }
+    ]
+  },
+  {
+    "Id": "mov_mesa_pequena",
+    "Name": "Mesa Pequena de Apoio",
+    "Category": "Móveis",
+    "Description": "Mesinha quadrada de madeira para cantos e varandas.",
+    "OutputItemId": "item_mesa_pequena",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 4 }
+    ]
+  },
+  {
+    "Id": "mov_cadeira_madeira",
+    "Name": "Cadeira de Madeira Maciça",
+    "Category": "Móveis",
+    "Description": "Cadeira artesanal com encosto torneado.",
+    "OutputItemId": "item_cadeira_madeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 3 }
+    ]
+  },
+  {
+    "Id": "mov_banco_madeira",
+    "Name": "Banco Rústico de Madeira",
+    "Category": "Móveis",
+    "Description": "Banco longo de madeira para salas e varandas.",
+    "OutputItemId": "item_banco_madeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 4 }
+    ]
+  },
+  {
+    "Id": "mov_armario_madeira",
+    "Name": "Armário de Madeira",
+    "Category": "Móveis",
+    "Description": "Armário amplo de portas duplas com 12 espaços de armazenamento.",
+    "OutputItemId": "item_armario_madeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 8 },
+      { "ItemId": "pedra", "Quantity": 1 }
+    ]
+  },
+  {
+    "Id": "mov_estante_livros",
+    "Name": "Estante de Livros",
+    "Category": "Móveis",
+    "Description": "Estante de madeira cheia de livros e diários.",
+    "OutputItemId": "item_estante_livros",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 6 },
+      { "ItemId": "fibra", "Quantity": 2 }
+    ]
+  },
+  {
+    "Id": "mov_bau_madeira",
+    "Name": "Baú Reforçado de Madeira",
+    "Category": "Móveis",
+    "Description": "Baú resistente de madeira com ferragens e 12 espaços.",
+    "OutputItemId": "item_bau_madeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 6 },
+      { "ItemId": "pedra", "Quantity": 2 }
+    ]
+  },
+  {
+    "Id": "mov_prateleira_parede",
+    "Name": "Prateleira de Parede",
+    "Category": "Móveis",
+    "Description": "Prateleira de madeira para organizar objetos e utensílios.",
+    "OutputItemId": "item_prateleira_parede",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 3 }
+    ]
+  },
+  {
+    "Id": "mov_bancada_trabalho",
+    "Name": "Bancada de Trabalho",
+    "Category": "Móveis",
+    "Description": "Bancada robusta com ferramentas para fabricação.",
+    "OutputItemId": "item_bancada_trabalho",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 8 },
+      { "ItemId": "pedra", "Quantity": 2 }
+    ]
+  },
+  {
+    "Id": "mov_bancada_cozinha",
+    "Name": "Bancada de Cozinha",
+    "Category": "Móveis",
+    "Description": "Balcão de madeira para preparo culinário rural.",
+    "OutputItemId": "item_bancada_cozinha",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 7 },
+      { "ItemId": "pedra", "Quantity": 2 }
+    ]
+  },
+  {
+    "Id": "mov_bancada_artesanato",
+    "Name": "Bancada de Artesanato",
+    "Category": "Móveis",
+    "Description": "Bancada dedicada à criação de peças artesanais.",
+    "OutputItemId": "item_bancada_artesanato",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 7 },
+      { "ItemId": "fibra", "Quantity": 3 }
+    ]
+  },
+  {
+    "Id": "mov_sofa_couro",
+    "Name": "Sofá de Couro",
+    "Category": "Móveis",
+    "Description": "Sofá rústico estofado em couro legítimo.",
+    "OutputItemId": "item_sofa_couro",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 5 },
+      { "ItemId": "pele", "Quantity": 3 },
+      { "ItemId": "fibra", "Quantity": 2 }
+    ]
+  },
+  {
+    "Id": "mov_vaso_planta",
+    "Name": "Vaso de Planta",
+    "Category": "Decoração",
+    "Description": "Vaso de barro com planta ornamental tropical.",
+    "OutputItemId": "item_vaso_planta",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "argila", "Quantity": 2 },
+      { "ItemId": "fibra", "Quantity": 2 }
+    ]
+  },
+  {
+    "Id": "mov_tapete_artesanal",
+    "Name": "Tapete Artesanal",
+    "Category": "Decoração",
+    "Description": "Tapete tecido com fibras vegetais (caminhável).",
+    "OutputItemId": "item_tapete_artesanal",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "fibra", "Quantity": 4 }
+    ]
+  },
+  {
+    "Id": "mod_rec_piso_madeira_ref",
+    "Name": "Piso de Madeira Reforçada",
+    "Category": "Construção",
+    "Description": "Tábuas escuras reforçadas com pinos de acabamento.",
+    "OutputItemId": "mod_piso_madeira_reforcada",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 3 },
+      { "ItemId": "pedra", "Quantity": 1 }
+    ]
+  },
+  {
+    "Id": "mod_rec_piso_tijolos",
+    "Name": "Piso de Tijolos Artesanais",
+    "Category": "Construção",
+    "Description": "Piso modular de tijolos artesanais assentados.",
+    "OutputItemId": "mod_piso_tijolos",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "tijolo_queimado", "Quantity": 2 },
+      { "ItemId": "barro", "Quantity": 1 }
+    ]
+  },
+  {
+    "Id": "mod_rec_fund_tijolos",
+    "Name": "Fundação de Tijolos",
+    "Category": "Construção",
+    "Description": "Base reforçada de tijolos artesanais.",
+    "OutputItemId": "mod_fundacao_tijolos",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "tijolo_queimado", "Quantity": 3 },
+      { "ItemId": "pedra", "Quantity": 1 }
+    ]
+  },
+  {
+    "Id": "mod_rec_parede_decorativa",
+    "Name": "Parede de Madeira Decorativa",
+    "Category": "Construção",
+    "Description": "Parede de madeira avermelhada com acabamento entalhado.",
+    "OutputItemId": "mod_parede_decorativa",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 4 },
+      { "ItemId": "fibra", "Quantity": 2 }
+    ]
+  },
+  {
+    "Id": "mod_rec_telhado_tabuas",
+    "Name": "Telhado de Tábuas",
+    "Category": "Construção",
+    "Description": "Telhado modular em tábuas verticais vermelho-terracota.",
+    "OutputItemId": "mod_telhado_tabuas",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 4 }
+    ]
+  },
+  {
+    "Id": "mod_rec_telhado_horizontal",
+    "Name": "Peça de Telhado Horizontal",
+    "Category": "Construção",
+    "Description": "Peça modular de telhado com tábuas horizontais.",
+    "OutputItemId": "mod_telhado_horizontal",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 4 }
+    ]
+  },
+  {
+    "Id": "mod_rec_telhado_vertical",
+    "Name": "Peça de Telhado Vertical",
+    "Category": "Construção",
+    "Description": "Peça modular de telhado com tábuas verticais.",
+    "OutputItemId": "mod_telhado_vertical",
+    "OutputQuantity": 4,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 4 }
+    ]
+  },
+  {
+    "Id": "mod_rec_telhado_canto",
+    "Name": "Cantos e Junções de Telhado",
+    "Category": "Construção",
+    "Description": "Acabamento modular para cantos e junções de telhado.",
+    "OutputItemId": "mod_telhado_canto",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 3 }
+    ]
+  },
+  {
+    "Id": "mod_rec_telhado_beiral",
+    "Name": "Acabamento de Beiral",
+    "Category": "Construção",
+    "Description": "Beiral inclinado com acabamento frontal de telhado.",
+    "OutputItemId": "mod_telhado_inclinado",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 3 }
+    ]
+  },
+  {
+    "Id": "mod_rec_janela_grande",
+    "Name": "Janela Grande",
+    "Category": "Construção",
+    "Description": "Janela ampla com moldura de madeira integrada à parede.",
+    "OutputItemId": "mod_janela_grande",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 3 },
+      { "ItemId": "fibra", "Quantity": 1 }
+    ]
+  },
+  {
+    "Id": "mod_rec_parede_porta",
+    "Name": "Parede com Abertura de Porta",
+    "Category": "Construção",
+    "Description": "Parede modular de madeira avermelhada com vão de porta.",
+    "OutputItemId": "mod_parede_porta",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 3 }
+    ]
+  },
+  {
+    "Id": "mod_rec_parede_janela",
+    "Name": "Parede com Abertura de Janela",
+    "Category": "Construção",
+    "Description": "Parede modular de madeira avermelhada com vão de janela.",
+    "OutputItemId": "mod_parede_janela",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 3 }
+    ]
+  },
+  {
+    "Id": "mod_rec_cerca_madeira",
+    "Name": "Cerca Modular de Madeira",
+    "Category": "Construção",
+    "Description": "Cerca de madeira avermelhada alinhada à grade modular.",
+    "OutputItemId": "mod_cerca_madeira",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 2 }
+    ]
+  },
+  {
+    "Id": "mod_rec_moldura_madeira",
+    "Name": "Moldura de Madeira",
+    "Category": "Construção",
+    "Description": "Acabamento de moldura em madeira para paredes e fachadas.",
+    "OutputItemId": "mod_moldura_madeira",
+    "OutputQuantity": 2,
+    "RequiredSkill": "Carpintaria",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 2 },
+      { "ItemId": "fibra", "Quantity": 1 }
+    ]
+  },
+  {
+    "Id": "mod_rec_decoracao_madeira",
+    "Name": "Elemento Decorativo de Madeira",
+    "Category": "Construção",
+    "Description": "Ornamento entalhado de madeira para fachadas e interiores.",
+    "OutputItemId": "mod_decoracao_madeira",
+    "OutputQuantity": 1,
+    "RequiredSkill": "Artesanato",
+    "RequiredLevel": 1,
+    "RequiredStation": "",
+    "Ingredients": [
+      { "ItemId": "madeira", "Quantity": 2 },
+      { "ItemId": "fibra", "Quantity": 1 }
+    ]
+  }
+]

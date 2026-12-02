@@ -1,0 +1,42 @@
+[
+  {
+    "id": "semente_nabo",
+    "cropId": "nabo",
+    "name": "Nabo de Yacanto",
+    "daysToGrow": 3,
+    "seedPrice": 20,
+    "sellPrice": 65,
+    "energyRestore": 28,
+    "regrows": false
+  },
+  {
+    "id": "semente_tomate",
+    "cropId": "tomate",
+    "name": "Tomate Serrano",
+    "daysToGrow": 4,
+    "seedPrice": 45,
+    "sellPrice": 120,
+    "energyRestore": 42,
+    "regrows": true
+  },
+  {
+    "id": "semente_milho",
+    "cropId": "milho",
+    "name": "Milho Dourado",
+    "daysToGrow": 5,
+    "seedPrice": 60,
+    "sellPrice": 165,
+    "energyRestore": 55,
+    "regrows": true
+  },
+  {
+    "id": "semente_abobora",
+    "cropId": "abobora",
+    "name": "Abóbora Imperial",
+    "daysToGrow": 6,
+    "seedPrice": 90,
+    "sellPrice": 280,
+    "energyRestore": 85,
+    "regrows": false
+  }
+]

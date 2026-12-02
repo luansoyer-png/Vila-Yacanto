@@ -1,0 +1,819 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>VilaYacanto.Android</name>
+    </assembly>
+    <members>
+        <member name="T:VilaYacanto.AndroidApp.AndroidKeystoreLicenseStore">
+            <summary>
+            Armazenamento persistente e criptografado de licença usando Android Keystore (AES-GCM-NoPadding)
+            + SharedPreferences privado fora da pasta de cache do aplicativo.
+            - Imune à limpeza de cache.
+            - Persiste após reiniciar o celular ou atualizar o APK.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:VilaYacanto.AndroidApp.ApkUpdateOverlayView" -->
+        <member name="T:VilaYacanto.AndroidApp.LicenseGateView">
+            <summary>
+            Tela nativa Android de cadastro e validação de licença de Vila Yacanto.
+            Exibida antes do menu principal e antes de carregar qualquer save.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.AndroidApp.LicenseGateView.BeginStartupCheck">
+            <summary>
+            Inicia o fluxo de licença ao abrir o APK:
+            - Se já houver cadastro salvo, consulta imediatamente o serviço oficial.
+            - Caso contrário, exibe a tela de cadastro inicial.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Updating.ApkUpdateManager.TryExtractConfirmedDownloadUrlFromHtml(System.String,System.String)">
+            <summary>
+            Parses Google Drive's intermediate virus-scan HTML page and extracts the real confirmed download URL.
+            Returns null if the HTML is not a downloadable Google Drive confirmation page (e.g. 404 or private file).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Updating.ApkUpdateManager.BackupPlayerSavesBeforeUpdate">
+            <summary>
+            Creates a safe pre-update backup of all player saves (savegame.json, save_admin.json, settings.json)
+            so no player progress is ever lost during an update!
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Updating.UpdateCheckStatus">
+            <summary>
+            Os quatro estados oficiais da verificação de atualização de Vila Yacanto (PC e Android).
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Updating.GoogleDriveUrlHelper">
+            <summary>
+            Utilitário compartilhado (PC + Android) para converter links de compartilhamento do Google Drive
+            em URLs de download direto sem exigir login, navegador ou autorização do jogador, além de
+            resolver páginas HTML intermediárias de confirmação de arquivos grandes e validar SHA-256.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:VilaYacanto.Updating.UpdateVersionComparator" -->
+        <member name="T:VilaYacanto.Updating.PcUpdateChecker">
+            <summary>
+            Verificador silencioso de atualizações pelo Google Drive para a versão PC (Windows) de Vila Yacanto.
+            - Roda 100% em segundo plano sem abrir navegador, Google Drive ou qualquer janela visível.
+            - Nunca exibe erro em modo offline ou servidor indisponível.
+            - Pergunta somente quando existe uma versão estritamente superior.
+            - Respeita "Atualizar depois" durante toda a sessão atual.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Updating.PcUpdateDownloaderAndInstaller">
+            <summary>
+            Motor de download em segundo plano, validação de integridade (tamanho + SHA-256),
+            backup de saves/configurações e instalação segura para PC (Windows).
+            - Nunca substitui arquivos por downloads incompletos ou corrompidos.
+            - Preserva 100% dos saves, configurações e progresso do jogador.
+            - Em caso de falha, mantém a versão anterior intacta e funcional.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:VilaYacanto.Admin.AdminModeSystem" -->
+        <member name="M:VilaYacanto.Admin.AdminModeSystem.ModifyRecipeForAdminSave(VilaYacanto.Crafting.CraftingSystem,System.String,System.Int32,System.Collections.Generic.List{VilaYacanto.Crafting.RecipeIngredient},System.String@)">
+            <summary>
+            Modifies a recipe strictly inside this Admin Save (never touches global recipes.json!).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Admin.AdminModeSystem.ValidateTreePlacement(System.String,System.Int32,System.Int32,VilaYacanto.World.WorldManager,VilaYacanto.Crafting.ModularBuildingSystem,VilaYacanto.Crafting.MasonryAndPlacementSystem,VilaYacanto.NPCs.NPCSystem,System.String@)">
+            <summary>
+            Validates whether a tree can be placed at (tx, ty) in the given biome without blocking roads, water, buildings, or NPCs!
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.Animals.AnimalAI.SnapToTileCenter(VilaYacanto.Animals.AnimalData)" -->
+        <member name="M:VilaYacanto.Animals.AnimalAI.FindGridPath(VilaYacanto.Animals.AnimalData,System.Int32,System.Int32,System.Int32,System.Int32,VilaYacanto.World.WorldManager,VilaYacanto.Resources.ResourceSystem,System.Int32)">
+            <summary>
+            Fast bounded A* pathfinder on the integer tile grid from current tile center to goal tile center.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Animals.AnimalAI.StepAlongGridPath(VilaYacanto.Animals.AnimalData,System.Single,System.Single,VilaYacanto.World.WorldManager,VilaYacanto.Resources.ResourceSystem,System.Boolean)">
+            <summary>
+            Steps the animal smoothly from tile center to tile center along its A* GridPath.
+            Returns true if still moving, false once cleanly snapped to the exact center of its final tile!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Animals.AnimalManager.EnsureTempleForestAnimals">
+            <summary>
+            Garante que a Floresta Antiga do Templo Asteca ("Floresta_Templo") possua fauna silvestre rica
+            tanto em partidas novas quanto ao carregar saves antigos!
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:VilaYacanto.Audio.AudioManager" -->
+        <member name="M:VilaYacanto.Audio.AudioManager.SyncDayNightMusic(System.Boolean,System.Single,System.Single)">
+            <summary>
+            Central Day/Night BGM controller: plays musicadia.mp3 in a continuous loop during the day
+            and smoothly fades to musicanoite.mp3 at night (and back at dawn) without ever restarting on
+            map transitions, house entries, or menu/inventory opening!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Audio.AudioManager.SyncPlayerFootstep(System.Boolean,System.Single,System.String,System.Single,System.Single,VilaYacanto.World.WorldManager)">
+            <summary>
+            Animation-frame-synchronized player footsteps matching the exact surface under the player's feet.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.Audio.AudioManager.UpdateWorldSoundscape(System.Single,System.String,System.Single,System.Single,VilaYacanto.Time.TimeSystem,VilaYacanto.World.WorldManager,VilaYacanto.Animals.AnimalManager,VilaYacanto.NPCs.NPCSystem,VilaYacanto.SaveSystem.GameSettings)" -->
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.Camera.CameraZoomController.ApplyPinchFactor(System.Single,VilaYacanto.SaveSystem.GameSettings)" -->
+        <member name="T:VilaYacanto.Cheats.CheatConsoleAndGodUI">
+            <summary>
+            Interface gráfica do Console Secreto de Desenvolvedor (tecla T no PC / botão CMD no Android)
+            e do Inventário Secreto (comando DEUS) com pesquisa, filtros por categoria e escolha de quantidade.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Cheats.CheatStateData">
+            <summary>
+            Estado persistente dos cheats de Vila Yacanto (salvo dentro de StoryProgressData -> savegame.json).
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Cheats.CheatManager">
+            <summary>
+            Gerenciador central dos 9 comandos secretos de Vila Yacanto (PC e Android):
+            rico, criativo, invencivel, mestre, reidasplantas, pescador, ateamanha, infinito, deus.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Cheats.CheatManager.ApplyContinuousEffects(VilaYacanto.Player.PlayerController,VilaYacanto.Magic.ForestMagicSystem,VilaYacanto.Story.StoryManager)">
+            <summary>
+            Aplica os efeitos contínuos de INVENCIVEL e INFINITO a cada frame sem alterar permanentemente os valores-base.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Cheats.CheatManager.ExecuteCommand(System.String,VilaYacanto.Cheats.CheatExecutionContext)">
+            <summary>
+            Executa qualquer um dos 9 comandos secretos sem diferenciar maiúsculas e minúsculas.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Cheats.CheatManager.GetFilteredCatalogItems(VilaYacanto.Inventory.InventorySystem)">
+            <summary>
+            Filtra os itens reais do catálogo oficial do jogo para o Inventário Secreto (DEUS).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Cheats.CheatManager.GiveSelectedGodItem(VilaYacanto.Inventory.InventorySystem,VilaYacanto.Story.StoryManager,System.String,System.Int32,System.String@)">
+            <summary>
+            Adiciona o item selecionado do Inventário Secreto (DEUS) ao inventário normal do jogador.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Combat.DeathAndRespawnController">
+            <summary>
+            Sistema completo de morte, tela de perda de consciência, ressurgimento em uma casa válida da vila,
+            animação de despertar na cama e diálogo variado com o NPC responsável pelo resgate.
+            Preserva 100% do inventário, ferramentas, missões, história, amizades e calendário.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Combat.NocturnalCreatureSystem">
+            <summary>
+            Sistema completo das 4 criaturas noturnas (Saci-Pererê, Slimes, Anacondas, Fantasmas),
+            geração controlada por horário/bioma, projéteis especiais e regra de proteção por iluminação
+            (ativa na Fazenda, desativada na Floresta).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Combat.NocturnalCreatureSystem.DoesLightProtectInBiome(System.String)">
+            <summary>
+            Regra oficial de iluminação:
+            - NA CIDADE (Vila) e NA FAZENDA: áreas iluminadas protegem contra criaturas hostis.
+            - NAS FLORESTAS (todas as 5): iluminação ajuda na visibilidade, mas NÃO bloqueia criaturas!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Crafting.CraftingSystem.CanFitCraftOutput(VilaYacanto.Crafting.CraftingRecipe,VilaYacanto.Inventory.InventorySystem,System.Int32)">
+            <summary>
+            Simulates consuming ingredients and verifies whether the full output quantity can fit in the 10-slot backpack
+            respecting MaxStack and non-stackable rules, without mutating the real inventory.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.Crafting.MasonryAndPlacementSystem.UpdateProductionTimers(System.Single,VilaYacanto.Time.WeatherType)" -->
+        <member name="M:VilaYacanto.Crafting.ModularBuildingSystem.UpdateDoorsAndRoofCutaway(System.Single,System.String,System.Single,System.Single,VilaYacanto.NPCs.NPCSystem,System.Boolean@,System.Boolean@)">
+            <summary>
+            Automatically opens doors when Player or NPCs walk right up to them (seamless walk-through without teleport!)
+            and updates the smooth roof cutaway when the player steps inside any modular room!
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.Crafting.ModularBuildingSystem.InitializeVillageModularHouses(VilaYacanto.Inventory.InventorySystem,VilaYacanto.World.WorldManager,VilaYacanto.Crafting.MasonryAndPlacementSystem)" -->
+        <member name="M:VilaYacanto.Crafting.ModularBuildingSystem.BuildLongHorizontalHouse(System.String,System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.String,System.String,System.String,System.String,System.String,System.String,System.String,VilaYacanto.Inventory.InventorySystem,VilaYacanto.World.WorldManager,VilaYacanto.Crafting.MasonryAndPlacementSystem,System.String,System.String)">
+            <summary>
+            Builds a Long Horizontal 3-room residence (Quarto | Sala | Cozinha side-by-side in one wide row!)
+            with full-width front veranda and every room strictly 5x5..10x10 usable tiles!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Crafting.ModularBuildingSystem.BuildSpaciousThreeRoomHouse(System.String,System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,VilaYacanto.Crafting.HouseLayoutType,System.Boolean,System.String,System.String,System.String,System.String,System.String,System.String,System.String,VilaYacanto.Inventory.InventorySystem,VilaYacanto.World.WorldManager,VilaYacanto.Crafting.MasonryAndPlacementSystem,System.String,System.String)">
+            <summary>
+            Builds a spacious modular residence with 3 distinct rooms (Quarto, Cozinha, Sala) in 5 distinct architectural silhouettes
+            (LShapeRight, LShapeLeft, TShape, RecessedEntry, AsymmetricWing), every room strictly 5x5..10x10 usable tiles!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Economy.ShippingBinSystem.ProcessEndOfDaySales(VilaYacanto.Time.TimeSystem,VilaYacanto.Inventory.InventorySystem,System.Int32@)">
+            <summary>
+            Processes ONLY the 10 slots of the Shipping Bin once per day key (idempotent — prevents duplicate sales on Save/Load!).
+            Credits the player's Gold and empties sold slots, returning the DailyAccountingReport for the UI.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Economy.WorldGroundItemSystem.UpdateProximityAutoPickup(System.Single,System.String,System.Single,System.Single,VilaYacanto.Inventory.InventorySystem,System.Boolean@)">
+            <summary>
+            Automatically pulls nearby ground items toward the player and collects them into the backpack if space is available.
+            Never collects an item twice and never deletes an item when the backpack is full!
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Farming.CropCatalog">
+            <summary>
+            Catálogo oficial das 60 culturas brasileiras de Vila Yacanto (15 por estação),
+            com compatibilidade climática realista e mecânicas especiais para culturas permanentes e raízes.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Farming.FarmingSystem.IsCrashSiteFertileTile(System.Int32,System.Int32)">
+            <summary>
+            Solo especial extremamente nutritivo ao redor dos destroços do avião P-32 na Fazenda!
+            Acelera o crescimento das plantações e dobra a produtividade da colheita.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Farming.IrrigationSystem">
+            <summary>
+            Sistema de Irrigação por Valas escavadas com a Enxada.
+            - Valas conectadas a fontes de água (rios, córregos, lagos) recebem fluxo automático por BFS.
+            - Cada quadrado de vala com água irriga EXATAMENTE 1 quadrado adjacente (N/S/L/O) de plantação por dia.
+            - Emparelhamento bipartido ótimo (Kuhn) evita que duas valas desperdicem água na mesma plantação.
+            - A água não é consumida permanentemente e renova a irrigação a cada novo dia.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Farming.IrrigationSystem.RecalculateWaterNetwork(VilaYacanto.World.WorldManager,VilaYacanto.Resources.ResourceSystem,System.Func{System.Int32,System.Int32,System.Boolean})">
+            <summary>
+            Recalcula por BFS quais valas estão conectadas a uma fonte de água válida (rio/córrego/lago).
+            Água nunca atravessa terrenos bloqueados ou obstáculos.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Farming.IrrigationSystem.GetAutoTileMask(System.Int32,System.Int32,VilaYacanto.World.WorldManager)">
+            <summary>
+            Bitmask de conexão visual (N=1, E=2, S=4, W=8) para conectar valas entre si e a fontes de água sem espaços.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Farming.IrrigationSystem.ApplyDailyAutomaticIrrigation(VilaYacanto.Farming.FarmingSystem,VilaYacanto.World.WorldManager,VilaYacanto.Resources.ResourceSystem,System.Func{System.Int32,System.Int32,System.Boolean})">
+            <summary>
+            Distribuição diária inteligente de irrigação:
+            - Cada quadrado de vala com água irriga NO MÁXIMO 1 plantação adjacente (cima, baixo, esquerda, direita) por dia.
+            - Usa emparelhamento bipartido máximo (Kuhn) para distribuir a água de forma ótima sem desperdício.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Festivals.BrazilianFestivalsSystem">
+            <summary>
+            Motor completo das 8 Festividades Brasileiras de Vila Yacanto (2 por estação, 100% offline).
+            - Suporta datas móveis reais adaptadas ao calendário anual para Carnaval e Páscoa (sem mudar de estação).
+            - Reúne fisicamente TODOS os NPCs na Praça/Ruas da Vila em posições exclusivas sem sobreposição.
+            - Gerencia decorações temporárias, atividades jogáveis, diálogos especiais, partículas/fogos virtuais e recompensas por ano.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Festivals.BrazilianFestivalsSystem.GetStartDayForYear(VilaYacanto.Festivals.FestivalDefinition,System.Int32)">
+            <summary>
+            Calcula a data móvel anual (Carnaval e Páscoa) mantendo-as sempre dentro de suas estações oficiais no calendário de 28 dias!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Festivals.BrazilianFestivalsSystem.GatherAllNpcsToFestival(VilaYacanto.NPCs.NPCSystem,VilaYacanto.Festivals.FestivalDefinition,System.Boolean)">
+            <summary>
+            Posiciona TODOS os NPCs (7 principais + 10 secundários + futuros) na Praça/Ruas da Vila em grade espaçada sem sobreposição!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Festivals.BrazilianFestivalsSystem.ParticipateInMainActivity(VilaYacanto.Festivals.FestivalDefinition,System.Int32,VilaYacanto.Inventory.InventorySystem,VilaYacanto.Story.StoryManager)">
+            <summary>
+            Executa a atividade principal jogável da festividade ativa e concede recompensa diferente por ano!
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Festivals.FestivalWorldRenderer">
+            <summary>
+            Renderiza fisicamente a decoração dinâmica das 8 Festividades Brasileiras na Praça e Ruas da Vila
+            (bandeirinhas, barracas, arcos, ovos de Páscoa coletáveis, fogueira junina, árvore de Natal, partículas e fogos virtuais).
+            100% compatível com PC e GdiAndroidCompat (Android).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Fishing.FishingController.HandleActionInput(VilaYacanto.Inventory.InventorySystem,VilaYacanto.Inventory.FishInventory,VilaYacanto.Fishing.FishCatalog,System.Boolean@)">
+            <summary>
+            Called when player presses Space / Left Click during fishing.
+            Returns status message if an event occurred.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "P:VilaYacanto.Hunting.BowAndArrowSystem.FireCooldownRemaining" -->
+        <member name="M:VilaYacanto.Inventory.InventorySystem.GiveStarterKit">
+            <summary>
+            Legacy compatibility method: clears slots so new games start with an empty 20-slot backpack until villagers deliver tools!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Inventory.InventorySystem.MoveOrSwapOrStackSlots(System.Int32,System.Int32)">
+            <summary>
+            Moves, stacks (respecting MaxStack=99), or swaps items between two backpack slots (0..9) via mouse drag-and-drop!
+            </summary>
+        </member>
+        <member name="P:VilaYacanto.Licensing.LicenseConfig.RequiredLicenseEpoch">
+            <summary>
+            Época mínima de validação de licença exigida por esta versão do APK.
+            Atualizações comuns mantêm o mesmo valor (não exigem nova verificação online).
+            Somente quando uma atualização incrementar este valor será solicitada nova validação online.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Licensing.ILicenseSecureStore">
+            <summary>
+            Armazenamento seguro complementar (no Android, usa Android Keystore + SharedPreferences fora do cache).
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Licensing.LicenseManager">
+            <summary>
+            Gerenciador oficial de cadastro e validação online de licença do Vila Yacanto (Android APK).
+            Totalmente independente dos arquivos de Save (armazenado em DataRoot/License/license_registration.json).
+            </summary>
+        </member>
+        <member name="P:VilaYacanto.Licensing.LicenseManager.AllowInsecureLoopbackForTests">
+            <summary>
+            Permite endpoint http://127.0.0.1 exclusivamente em suítes de teste automatizadas locais.
+            Em produção (APK), deve permanecer sempre false (HTTPS obrigatório).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Licensing.LicenseManager.TryAuthorizeLocally(VilaYacanto.Licensing.LicenseVerificationResult@,System.Boolean@)">
+            <summary>
+            Verifica localmente se este dispositivo já possui uma autorização de licença validada,
+            íntegra (HMAC vinculado ao dispositivo) e compatível com a época exigida pela versão atual.
+            NÃO acessa a internet: permite abrir e jogar 100% offline sem verificações repetidas!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Licensing.LicenseManager.VerifySavedRegistrationAsync">
+            <summary>
+            Verifica o cadastro salvo localmente:
+            - Se já houver licença local válida e nenhuma atualização exigir nova validação, libera IMEDIATAMENTE (inclusive offline!).
+            - Só consulta a internet na 1ª ativação, se os dados estiverem ausentes/corrompidos, ou se uma atualização exigir revalidação.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Licensing.LicenseManager.VerifyLicenseAsync(System.String,System.String,System.Boolean)">
+            <summary>
+            Envia nome e e-mail ao serviço oficial de validação em HTTPS e valida a resposta assinada.
+            Somente persiste/atualiza o cadastro local quando a licença for efetivamente aprovada pelo servidor.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Lighting.StardewLightMapSystem">
+            <summary>
+            Stardew Valley-inspired Multiplicative Cobalt-Blue LightMap System native to Vila Yacanto's C# WinForms / GDI+ 2D pipeline.
+            Composes a reusable low-res LightMap filled with the time-of-day ambient color (deep cobalt blue at night),
+            stamps smooth radial light gradients for every active light source (torches, campfires, street lamps, windows, lanterns),
+            and applies exact multiplicative blending (DstColor * LightColor) onto the world scene buffer before HUD rendering.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Lighting.StardewLightMapSystem.GetAmbientLightColor(VilaYacanto.Time.TimeSystem,System.String,System.Boolean)">
+            <summary>
+            Consults the existing TimeSystem clock and weather directly (no duplicate clock!).
+            Periods:
+              06:00 - 08:30 : Amanhecer (DeepNight -> Dawn -> Day)
+              08:30 - 17:00 : Dia (White 255,255,255, or Rain tint 173,184,217)
+              17:00 - 19:30 : Entardecer (Day -> Sunset 242,158,115)
+              19:30 - 21:30 : Transição para noite (Sunset -> DeepNight 28,41,122)
+              21:30 - 06:00 : Noite profunda (Cobalt Blue 28,41,122)
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Lighting.StardewLightMapSystem.SyncWorldLights(System.String,VilaYacanto.World.WorldManager,VilaYacanto.Crafting.MasonryAndPlacementSystem,VilaYacanto.Player.PlayerController,VilaYacanto.Time.TimeSystem)">
+            <summary>
+            Synchronizes all real light sources in the current biome (torches, campfires, street lamps, windows, mine lanterns, player aura).
+            Prevents duplicate registrations and stale references on map change or Save/Load!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Lighting.StardewLightMapSystem.ApplyMultiplicativeLightMap(System.Drawing.Bitmap,System.Drawing.Color,System.String,System.Single,System.Single,System.Single,System.Int32,System.Single)">
+            <summary>
+            Renders the LightMap (ambient color + radial gradients of active lights) and applies exact multiplicative blending
+            (DstColor * LightColor) directly onto the scene buffer, revealing warm original colors around lights against the cobalt-blue night!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Lighting.StardewLightMapSystem.ApplyAndroidGpuLightMap(System.Drawing.Graphics,System.Int32,System.Int32,System.Single,System.Single,System.Single,System.Int32,System.String,System.Boolean,VilaYacanto.Time.TimeSystem,System.Single)">
+            <summary>
+            Hardware-accelerated GPU Multiplicative LightMap for Android!
+            Computes ONLY the downscaled LightMap (1/8 resolution = ~200x90 = 18k pixels vs 1.15M pixels on CPU!)
+            and blends it directly onto the GPU Canvas via PorterDuff.Mode.Multiply (zero 4.6MB software scene buffer!).
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:VilaYacanto.Lighting.StardewTorchLight" -->
+        <member name="M:VilaYacanto.Lighting.StardewTorchLight.SmoothNoise1D(System.Single)">
+            <summary>
+            Evaluates smooth, organic 1D Perlin-style gradient noise so each flame breathes independently without harsh strobe blinking.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Magic.ForestMagicSystem">
+            <summary>
+            Sistema expansível de Magia da Floresta de Vila Yacanto.
+            - Desbloqueado exclusivamente por exploração noturna (encontro com Iara).
+            - Primeiro poder jogável: Vendaval (redemoinho esmeralda-turquesa controlado pelo jogador).
+            - Regra obrigatória de segurança: bloqueia conjuração perto de NPCs sem gastar energia nem recarga.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Magic.ForestMagicSystem.IsAnyNpcWithinSafetyRadius(System.String,System.Single,System.Single,VilaYacanto.NPCs.NPCSystem,VilaYacanto.NPCs.NPCData@)">
+            <summary>
+            Verifica no momento exato da conjuração se existe qualquer NPC amigável dentro do raio de segurança.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Magic.ForestMagicSystem.TryCastPower(System.String,System.String,System.Single,System.Single,System.Single,System.Single,VilaYacanto.Story.StoryManager,VilaYacanto.NPCs.NPCSystem)">
+            <summary>
+            Tenta conjurar um poder mágico na direção (dirX, dirY).
+            Regra obrigatória: se houver NPC próximo, cancela imediatamente SEM consumir energia nem iniciar recarga.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Magic.IaraSpiritSystem">
+            <summary>
+            Controla a presença permanente de Iara — Espírito Guardião da Floresta — na Floresta Norte (acima da fazenda).
+            - Permanece em área acessível e segura em "Floresta_Norte_Fazenda" (nunca dentro do Templo Asteca).
+            - No primeiro encontro, apresenta a mitologia amazônica, concede a primeira magia (Vendaval) com efeito visual
+              e registra o poder permanentemente no progresso do jogador.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Magic.IaraSpiritSystem.TrySpawnInForest(System.String,VilaYacanto.World.WorldManager,VilaYacanto.Resources.ResourceSystem,VilaYacanto.NPCs.NPCSystem)">
+            <summary>
+            Posiciona Iara em uma área segura e acessível na Floresta Norte (acima da fazenda),
+            próximo à clareira central (27, 18), sem sobrepor árvores, água, construções ou NPCs.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Magic.IaraSpiritSystem.InteractWithIara(VilaYacanto.Story.StoryManager,VilaYacanto.Magic.ForestMagicSystem,System.Boolean@)">
+            <summary>
+            Processa a conversa com Iara: no primeiro encontro ensina Vendaval, salva progresso e inicia a linha de missões de Tupã.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.NPCs.NPCPersonalityAndFunctions">
+            <summary>
+            Motor de Personalidade, História, Memória e Funções Únicas dos 7 NPCs principais de Vila Yacanto:
+            Seu Antônio (Acampador), Lanita (Cozinheira), Luan (Mochileiro), Ytalo (Garoto Pescador),
+            Elisa (Tatuadora), Wagner (Biólogo) e Danilo (Lutador).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.NPCs.NPCPersonalityAndFunctions.BuildContextualInteraction(VilaYacanto.NPCs.NPCData,VilaYacanto.Time.TimeSystem,System.String,VilaYacanto.Story.StoryManager,VilaYacanto.Inventory.InventorySystem,VilaYacanto.Crafting.CraftingSystem)">
+            <summary>
+            Constrói diálogo vivo, não-repetitivo e com memória + executa a função real de cada NPC
+            (ensinar receitas, catalogar biologia, sessões de treino, tatuagens cosméticas, histórias e pesca).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.NPCs.NPCSystem.SyncUnselectedPlayableCharactersAsVillagers(System.String)">
+            <summary>
+            Incorporates the 5 unselected Lanita Run characters as active villagers in Vila Yacanto with their
+            original Lanita Run sprites, unique personalities, dialogues, homes, and daily routines — never duplicating the chosen player!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.NPCs.NPCSystem.BuildMerchantSchedule(System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.String,System.Int32,System.Int32,System.Int32,System.Int32,System.Single)">
+            <summary>
+            Rotina comercial diária: o comerciante permanece atrás do balcão da loja durante todo o horário comercial (08:00–18:00)
+            e sai para passear/descansar em casa fora do expediente.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.NPCs.NPCSystem.SyncAllToCurrentClock(VilaYacanto.Time.TimeSystem)">
+            <summary>
+            Immediately snaps every NPC to the location/state matching the current global clock (used on LoadGame / startup).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.NPCs.NPCSystem.UpdateAllNPCs(System.Single,VilaYacanto.Time.TimeSystem,VilaYacanto.World.WorldManager,VilaYacanto.Resources.ResourceSystem,VilaYacanto.Crafting.ModularBuildingSystem,VilaYacanto.Crafting.MasonryAndPlacementSystem)">
+            <summary>
+            Updates all 10 NPCs continuously (even when the player is in another biome!) using A* navigation and real house doors.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.NPCs.NPCSystem.UpdateAntonioActiveEncounter(System.Single,System.Single,System.Single,System.String,VilaYacanto.Story.StoryManager,VilaYacanto.NPCs.NPCData@)">
+            <summary>
+            Evento ativo de encontro inicial: após as primeiras falas do protagonista nos destroços,
+            Seu Antônio sai de sua barraca (18, 9) e caminha até o protagonista para verificar se está ferido!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.NPCs.NPCSystem.UpdateLamplighterAndHouseTorches(System.Single,System.Single,VilaYacanto.World.WorldManager,VilaYacanto.Crafting.MasonryAndPlacementSystem)">
+            <summary>
+            Rotina real de acendimento de postes na Vila (NPC_07_Carpinteiro Seu Bento ao anoitecer/amanhecer)
+            e rotina noturna dos moradores acendendo as tochas internas de suas casas!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.NPCs.NPCSystem.FindPathAStar(System.String,System.Int32,System.Int32,System.Int32,System.Int32,VilaYacanto.World.WorldManager,VilaYacanto.Resources.ResourceSystem,VilaYacanto.Crafting.ModularBuildingSystem)">
+            <summary>
+            Grid A* Pathfinding with road-preference cost so NPCs naturally use streets, walk physically through house doors, and avoid walls/trees/rocks/water.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Player.AnimationController.DrawCharacterAligned(System.Drawing.Graphics,System.Drawing.Image,System.Single,System.Single,System.Int32,System.Int32,System.Boolean,System.Single,System.Single,System.Single,System.Boolean)">
+            <summary>
+            Draws any character (Player or NPC) preserving exact aspect ratio, consistent foot alignment,
+            smooth directional facing flip/lean, subtle idle breathing, and speed-synced walking stride bob.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:VilaYacanto.Player.CharacterSpriteCache" -->
+        <member name="M:VilaYacanto.Player.PlayerController.TryApplyDamage(System.Int32,System.Single,System.Single,System.Int32@)">
+            <summary>
+            Aplica dano ao protagonista respeitando o intervalo de invulnerabilidade (evita spam de som/dano por contato).
+            Retorna true somente quando o dano foi efetivamente aplicado.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.Player.PlayerController.UpdateMouseTarget(System.Single,System.Single,System.Int32,System.Func{System.Int32,System.Int32,System.Boolean})" -->
+        <!-- Badly formed XML comment ignored for member "T:VilaYacanto.Player.TouchNavigationSystem" -->
+        <member name="M:VilaYacanto.Player.TouchNavigationSystem.HandleWorldTap(System.String,System.Single,System.Single,System.Int32,System.Int32,VilaYacanto.World.WorldManager,VilaYacanto.Resources.ResourceSystem,VilaYacanto.Farming.FarmingSystem,VilaYacanto.Animals.AnimalManager,VilaYacanto.NPCs.NPCSystem,VilaYacanto.Crafting.MasonryAndPlacementSystem,VilaYacanto.Crafting.ModularBuildingSystem,System.Func{System.Int32,System.Int32,System.Boolean},System.String@)">
+            <summary>
+            Inspects what is at the tapped world tile (tx, ty) and computes an A* path
+            to either the exact tile (for movement/portals/crops) or the closest walkable
+            adjacent tile (for trees, rocks, NPCs, animals, chests, stations, buildings).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Player.TouchNavigationSystem.UpdateMovement(System.Single,VilaYacanto.Player.PlayerController,System.Func{System.Single,System.Single,System.Boolean},VilaYacanto.Player.TouchTargetKind@)">
+            <summary>
+            Advances the player smoothly along the active A* path without teleporting.
+            Returns true on the exact frame the player arrives at the target and should execute PendingTargetKind.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Resources.ResourceSystem.EnsureTempleAncientForestPopulated(VilaYacanto.World.WorldManager)">
+            <summary>
+            Garante que "Floresta_Templo" possua árvores densas mesmo ao carregar um save antigo!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Resources.ResourceSystem.GenerateTempleAncientForest(VilaYacanto.World.WorldManager)">
+            <summary>
+            Gera a Floresta Antiga ao redor do Templo Asteca ("Floresta_Templo") com a mesma densidade,
+            variedade de árvores amazônicas, arbustos e rochas das demais florestas do jogo,
+            mantendo a clareira central do templo, a entrada e a trilha principal livres e acessíveis.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Resources.ResourceSystem.RelocateTreesOverlappingModularHouses(VilaYacanto.World.WorldManager,VilaYacanto.Crafting.ModularBuildingSystem)">
+            <summary>
+            Guarantees NO tree in Vila overlaps or crowds any modular house/establishment (both on New Game and Loaded Saves).
+            Relocates any conflicting tree to the nearest open grass tile and rebuilds spatial collisions.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Resources.ResourceSystem.TryHarvestFruitWithMachete(VilaYacanto.Resources.ResourceNode,System.String,System.String@,System.Int32@,System.String@)">
+            <summary>
+            Harvests fruit from a fruit tree when struck by the Machete (tool_facao).
+            Strictly limited to ONCE per in-game day per individual tree (persisted via LastFruitHarvestDayKey).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Skills.SkillSystem.GainXP(VilaYacanto.Skills.SkillType,System.Int32,System.String,System.Int32@,System.Int32)">
+            <summary>
+            Awards XP to an independent profession with anti-spam cooldown protection.
+            Returns true if the profession leveled up!
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.Skills.SkillSystem.TryApplySecretCode(System.String)" -->
+        <member name="T:VilaYacanto.Social.DialogueBuildContext">
+            <summary>
+            Contexto cronológico, climático e narrativo compartilhado apenas como leitura
+            pelos bancos individuais de cada personagem.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Social.NPCCharacterDialogueBank">
+            <summary>
+            Bancos de diálogos, opções de resposta, histórias e interações 100% EXCLUSIVOS
+            de cada um dos 7 NPCs principais de Vila Yacanto.
+            Nenhum texto ou opção é compartilhado entre personagens diferentes.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Social.NPCDialogueManager">
+            <summary>
+            Motor Central de Conversação 100% Local em C# com Bancos Exclusivos por Personagem,
+            Controle Anti-Repetição (falas, assuntos, histórias únicas e opções), Consciência Cronológica,
+            Validade Temporal de Festivais e Evolução por Amizade.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Social.NPCDialogueManager.GetCandidatesForAudit(VilaYacanto.NPCs.NPCData,VilaYacanto.Time.TimeSystem,System.String,VilaYacanto.Story.StoryManager,VilaYacanto.Festivals.BrazilianFestivalsSystem)">
+            <summary>
+            Exposto para auditoria e testes de unicidade: retorna todos os candidatos construídos para o NPC no contexto atual.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Social.NPCGiftSystem">
+            <summary>
+            Sistema Universal de Presentes para TODOS os NPCs de Vila Yacanto (principais, secundários e futuros).
+            - 4 classificações configuráveis: Ama (+80), Gosta (+40), Indiferente (+5), Odeia (-40).
+            - Limite de 1 presente por NPC por dia de jogo.
+            - Protege ferramentas, itens ausentes e relíquias intransferíveis.
+            - Registra automaticamente na memória do NPC e nas preferências descobertas.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Social.NPCInteractionAndGiftUI">
+            <summary>
+            Interfaces de Conversação Interativa (3 Opções de Resposta) e Janela Universal de Presentes
+            100% compatíveis com PC e Android (sem interferir na barra inferior do APK) e adaptativas
+            à configuração de Acessibilidade (Tamanho dos textos: 0.85x, 1.00x, 1.20x, 1.40x).
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Social.NPCMemoryRecord">
+            <summary>
+            Memória individual e persistente de cada NPC de Vila Yacanto (salva dentro de StoryProgressData -> GameSaveData).
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Social.NPCProfileRegistry">
+            <summary>
+            Repositório central de perfis e preferências individuais de TODOS os NPCs de Vila Yacanto
+            (7 Principais + 10 Secundários + cadastro aberto para novos habitantes futuros).
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Social.NPCSecondaryDialogueBank">
+            <summary>
+            Bancos de diálogos, opções de resposta, histórias e interações 100% EXCLUSIVOS
+            para todos os 10 NPCs secundários de Vila Yacanto + fallback individualizado para novos NPCs futuros.
+            Nenhum morador secundário é cópia dos personagens principais ou de outro morador!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Story.IntroSequenceController.StartCrashWreckageThoughts(VilaYacanto.Player.PlayerController,VilaYacanto.Story.StoryManager,VilaYacanto.Audio.AudioManager,VilaYacanto.SaveSystem.GameSettings)">
+            <summary>
+            MOMENTO 1 — O Despertar nos Destroços do Avião (Fazenda, após a introdução cinematográfica do P-32).
+            Nunca revela o nome do personagem e nunca se repete após concluído.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Story.IntroSequenceController.StartVillageNameRecoveryThoughts(VilaYacanto.Player.PlayerController,VilaYacanto.Story.StoryManager,VilaYacanto.Audio.AudioManager,VilaYacanto.SaveSystem.GameSettings)">
+            <summary>
+            MOMENTO 2 — Recuperação do Nome ao Chegar à Vila pela primeira vez.
+            Substitui automaticamente {NOME_DO_PERSONAGEM} pelo nome escolhido na criação e nunca se repete após concluído.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Story.IntroVideoPlayer">
+            <summary>
+            Cross-platform fullscreen MP4 Intro Video Player for Vila Yacanto.
+            - On PC (Windows): uses hardware-accelerated WPF MediaElement inside WinForms ElementHost (H.264 + AAC, Stretch.Uniform).
+            - On Android (APK): delegates to MainActivity's native Android.Widget.VideoView overlay with touch skip button.
+            Ensures zero BGM overlap, zero control leakage during playback, clean resource disposal, and skip support.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Story.StoryManager.TryCollectPauBrasilWood(VilaYacanto.Inventory.InventorySystem,System.Int32,System.Int32@,System.String@)">
+            <summary>
+            Enforces the global daily limit of 2 units of Pau-Brasil wood per in-game day across all trees in the world.
+            Counts ONLY wood effectively obtained into the player's inventory!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Story.StoryManager.DeliverStarterTools(VilaYacanto.Inventory.InventorySystem,System.String@)">
+            <summary>
+            Delivers the starter equipment once per new game:
+            4 basic farm tools (Picareta, Machado, Enxada, Regador) + 1 Arco Simples + 20 Flechas empilhadas!
+            Never delivers again on LoadGame!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Story.StoryManager.TryProcessFirstMeetingAndEquipment(System.String,VilaYacanto.Inventory.InventorySystem,System.String@,System.Collections.Generic.List{System.String}@,System.Collections.Generic.List{System.String}@)">
+            <summary>
+            Returns a unique introductory dialogue for each Vila Yacanto villager on first meeting,
+            and delivers profession-specific starter equipment once per new game (or queues in PendingRewards if backpack is full).
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Temple.AltarModalRenderer">
+            <summary>
+            Interface interativa de um Altar do Templo Asteca (PC e Android).
+            Exibe nome, história, oferendas (depositado/necessário/restante), recompensa e botões de entrega individual ou total.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Temple.BoatNavigationSystem">
+            <summary>
+            Sistema funcional de navegação por barco desbloqueado após o Altar 2 (Restauração pela Caipora).
+            - Permite embarcar/desembarcar na Praia, Ilha Ancestral e rios compatíveis.
+            - Impede atravessar terra, pedras ou obstáculos.
+            - Conecta o mar da Praia à nova região explorável exclusiva: Ilha_Ancestral.
+            - Persiste a posição da embarcação no save!
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.Temple.BoatNavigationSystem.UpdateNavigation(System.Single,System.Single,System.Single,VilaYacanto.World.WorldManager,VilaYacanto.Story.StoryManager,System.Single@,System.Single@,System.String@,System.String@)" -->
+        <member name="T:VilaYacanto.Temple.CaiporaAndCinematicsSystem">
+            <summary>
+            Controla a entidade espiritual Caipora (Guardiã da Floresta) e as cenas cinematográficas
+            in-world de restauração dos 10 Altares, do Barco da Praia, da Proteção da Fazenda e do Avião P-32!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Temple.CaiporaAndCinematicsSystem.AdvanceStep">
+            <summary>
+            Avança para a próxima cena cinematográfica. Retorna true quando toda a sequência termina.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Temple.IaraTempleEncounterSystem">
+            <summary>
+            Controla o evento cinematográfico especial de primeira chegada à entrada do Templo dos Dez Altares,
+            conectando o templo a Iara, Tupã, o ciclo das quatro estações e a missão "O Segredo dos Dez Altares",
+            além dos diálogos dinâmicos de progresso nas visitas seguintes!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Temple.IaraTempleEncounterSystem.CheckAndTriggerFirstArrival(System.String,System.Single,System.Single,VilaYacanto.Story.StoryManager)">
+            <summary>
+            Dispara automaticamente na primeira chegada à entrada do templo (Floresta_Templo) ou ao entrar em Templo_Asteca.
+            Nunca repete após IaraTempleIntroCompleted == true.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Temple.IaraTempleEncounterSystem.AdvanceIntroStep(VilaYacanto.Story.StoryManager)">
+            <summary>
+            Avança a cena da primeira chegada. Quando conclui, salva a conclusão, atualiza enciclopédia/mapa
+            e libera os 10 altares e a missão "O Segredo dos Dez Altares"!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Temple.IaraTempleEncounterSystem.IsSubsequentVisitIaraVisible(System.String,VilaYacanto.Story.StoryManager)">
+            <summary>
+            Regra de progressão: Iara permanece exclusivamente na Floresta Norte, NUNCA dentro do Templo Asteca.
+            Ao chegar ao templo pela primeira vez, as inscrições ancestrais nas pedras revelam o segredo dos 10 altares!
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Temple.IaraTempleEncounterSystem.BuildProgressDialogue(VilaYacanto.Story.StoryManager,VilaYacanto.Temple.TenAltarsSystem)">
+            <summary>
+            Gera diálogo curto e dinâmico de progresso para visitas posteriores ao templo (incluindo comentários
+            sobre altares concluídos e preparação para o evento final da Caipora e do avião P-32!).
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.Temple.TenAltarsSystem">
+            <summary>
+            Sistema completo do Templo Asteca dos Dez Altares.
+            - 10 altares individuais (1..10) com oferendas das 4 estações, pesca climática, cultivo, mineração, forja, caça, culinária e magia.
+            - Bloqueio narrativo do 1º ano no Altar 10: só pode ser concluído no último dia do Ano 1 (Inverno Dia 28) ou a partir do Ano 2.
+            - Anti-duplicação rigorosa: consome exatamente a quantidade faltante do inventário e persiste permanentemente.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.Temple.TenAltarsSystem.DepositFromInventory(System.Int32,System.Int32,System.Boolean,VilaYacanto.Inventory.InventorySystem,VilaYacanto.Story.StoryManager,VilaYacanto.Time.TimeSystem)">
+            <summary>
+            Deposita 1 unidade ou todas as unidades compatíveis do inventário em um requisito (ou no altar inteiro).
+            Anti-duplicação rigorosa: nunca consome além do necessário e só grava se RemoveItem confirmar.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.UI.AmazonianDialogueBox">
+            <summary>
+            Componente central padronizado para TODAS as caixas de diálogo, conversas com NPCs/animais,
+            notificações, avisos de inventário/crafting e confirmações de Vila Yacanto.
+            Compartilha o design arredondado, natural e ornamentado com madeira trabalhada, papel envelhecido,
+            vinhas entrelaçadas, ramos nos cantos, folhas amazônicas e grafismos geométricos originais e respeitosos.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.UI.AmazonianDialogueBox.DrawOrnateFrame(System.Drawing.Graphics,System.Drawing.Rectangle,System.Func{System.String,System.Drawing.Image})">
+            <summary>
+            Desenha a moldura arredondada artesanal de madeira, papel envelhecido, vinhas, folhas nos cantos
+            e discretos grafismos geométricos originais.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.UI.AmazonianDialogueBox.DrawVineToastBox(System.Drawing.Graphics,System.Drawing.Rectangle,System.String,System.String,System.Drawing.Image)">
+            <summary>
+            Desenha uma caixa de notificação, coleta, fabricação ou aviso padronizada com o mesmo visual arredondado de vinhas e folhas.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.UI.AmazonianDialogueBox.DrawDialogue(System.Drawing.Graphics,System.Drawing.Rectangle,System.String,System.String,System.String,System.Drawing.Image,System.Single,System.Func{System.String,System.Drawing.Image},System.String[],System.Int32,System.String,System.Boolean)">
+            <summary>
+            Desenha a caixa de diálogo completa (NPCs, animais, missões, eventos e escolhas) com moldura arredondada
+            de madeira, vinhas e folhas, retrato emoldurado, texto progressivo e botões de resposta padronizados.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.UI.InstructionManualController">
+            <summary>
+            Manual de Instruções interativo de Vila Yacanto (PC e Android):
+            - 11 categorias navegáveis por abas laterais + rolagem.
+            - Campo de pesquisa em tempo real por palavras-chave (Plantar, Irrigação, Arco, Semente, Mina, Forja, Criaturas...).
+            - Detecção automática de plataforma (PC vs Android) na seção Controles.
+            - Descoberta progressiva para Criaturas, Regiões, Receitas e Ferramentas.
+            - Ilustração explicativa da irrigação por valas e mapa ilustrado das regiões descobertas.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.UI.PixelArtTheme">
+            <summary>
+            Identidade Visual Oficial Arredondada, Natural e Ornamentada de Vila Yacanto.
+            Inspirada em quadros artesanais de madeira trabalhada, papel envelhecido, vinhas entrelaçadas,
+            ramos nos cantos e folhas amazônicas, mantendo nitidez de pixel art.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.UI.PixelArtTheme.DrawRightSideHudPanel(System.Drawing.Graphics,System.Drawing.Rectangle,System.String,System.String,System.Int32,System.String,System.Int32,System.Int32,System.Int32,System.Boolean,System.Single,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.String,System.Int32,System.Int32,System.Single,System.Func{System.String,System.Drawing.Image})" -->
+        <member name="T:VilaYacanto.UI.AquaticSpriteSet">
+            <summary>
+            Conjunto completo de sprites aquáticos gerados a partir de spritesagua.jpg:
+            - 8 frames animados contínuos e sem emendas para oceano, lagos, águas rasas e correntezas de rios.
+            - 8 variações de areia (clara, dunas, úmida, escura com pedrinhas e tufos costeiros).
+            - Autotiles direcionais de referência para margens.
+            </summary>
+        </member>
+        <member name="T:VilaYacanto.UI.TerrainAndWaterRenderer">
+            <summary>
+            Motor Gráfico Contínuo de Ambientes Aquáticos e Terreno Pixel Art 2D Top-Down (PC + Android).
+            Baseado na paleta e texturas de spritesagua.jpg:
+            - Textura de água animada (8 frames sincronizados, SEM emendas entre tiles).
+            - Margens perfeitamente encaixadas ao SDF curvo dos rios, lagos e praias em sub-grade pixel art 8x8 (4x4px),
+              recortando a própria textura animada da água até a linha exata da margem e suavizando areia úmida -> areia dourada -> grama/terra!
+            - Zero blocos quadrados desconexos e zero alocação de Brush/Pen dentro do loop de tiles.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.UI.TerrainAndWaterRenderer.ClassifyWaterTile(VilaYacanto.World.WorldManager,System.String,System.Int32,System.Int32,System.Single)">
+            <summary>
+            Classifica a água de forma 100% coerente por bioma (sem misturar quadrados azul-escuro no meio de rios turquesa!).
+            - Praia / Ilha_Ancestral: oceano azul profundo -> azul médio -> turquesa rasa.
+            - Rios da Vila / Fazenda / Montanha / Florestas: correnteza turquesa contínua (vertical ou horizontal conforme o canal).
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.UI.TerrainAndWaterRenderer.DrawAnimatedWaterTile(System.Drawing.Graphics,VilaYacanto.World.WorldManager,System.String,System.Drawing.Rectangle,System.Int32,System.Int32,System.Single,System.Single,System.Boolean,VilaYacanto.UI.AquaticSpriteSet,System.Drawing.Brush,System.Drawing.Brush,System.Drawing.Brush,System.Drawing.Brush,System.Drawing.Pen)">
+            <summary>
+            Desenha um tile interno de água (100% água) com textura animada sincronizada de spritesagua.jpg,
+            profundidade suave no centro dos rios/lagos, reflexos móveis e iluminação dia/noite.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.UI.TerrainAndWaterRenderer.DrawAutotiledShoreAndBank(System.Drawing.Graphics,VilaYacanto.World.WorldManager,System.String,System.Int32,System.Int32,System.Int32,System.Single,System.Single,VilaYacanto.UI.AquaticSpriteSet,System.Drawing.Brush,System.Drawing.Brush,System.Drawing.Brush,System.Drawing.Brush,System.Drawing.Brush,System.Drawing.Brush,System.Drawing.Brush,System.Drawing.Brush,System.Drawing.Brush)" -->
+        <member name="T:VilaYacanto.UI.TextScaleManager">
+            <summary>
+            Gerenciador central de escala de fontes de acessibilidade do Vila Yacanto (PC e Android).
+            - Mantém o registro dos tamanhos base originais por componente para NUNCA aplicar multiplicadores repetidamente.
+            - Aplica exatamente 0.85x (Pequeno), 1.00x (Normal), 1.20x (Grande) e 1.40x (Muito grande).
+            - No Android, garante ótima legibilidade já no nível Normal em telas pequenas sem afetar sprites ou textos de debug.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.UI.TextScaleManager.SetPlatformOverrideForTests(System.Nullable{System.Boolean})">
+            <summary>
+            Usado apenas em testes automatizados para validar ambos os perfis (PC e Android).
+            </summary>
+        </member>
+        <member name="P:VilaYacanto.UI.TextScaleManager.EffectiveMultiplier">
+            <summary>
+            Fator efetivo aplicado sobre o tamanho base de cada fonte de UI.
+            No PC: igual ao multiplicador exato (0.85x, 1.00x, 1.20x, 1.40x).
+            No Android: inclui +12% de conforto visual base para telas menores, mantendo as 4 proporções intactas.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.UI.TextScaleManager.RegisterBaseSize(System.String,System.Single)">
+            <summary>
+            Registra o tamanho original de um componente apenas na primeira vez, impedindo
+            que escalas sejam reaplicadas cumulativamente sobre tamanhos já escalados.
+            </summary>
+        </member>
+        <member name="M:VilaYacanto.UI.TextScaleManager.GetBoxHeightScaleFactor">
+            <summary>
+            Fator de expansão vertical sugerido para caixas de diálogo e listas quando a fonte cresce,
+            garantindo que textos ocupem mais linhas e nunca fiquem cortados ou sobrepostos.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.UI.VilaYacantoWindow.TryAutoSelectToolForTarget(System.Int32,System.Int32)" -->
+        <!-- Badly formed XML comment ignored for member "M:VilaYacanto.UI.VilaYacantoWindow.DrawTorchFlameParticlesOnly(System.Drawing.Graphics)" -->
+        <member name="M:System.Drawing.Graphics.AttachCanvas(Android.Graphics.Canvas)">
+            <summary>Rebinds this pooled Graphics wrapper to the current frame's hardware Canvas (zero per-frame Paint/Matrix allocations!).</summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:System.Web.Script.Serialization.JavaScriptSerializer" -->
+    </members>
+</doc>

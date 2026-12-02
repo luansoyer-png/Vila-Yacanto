@@ -1,0 +1,16 @@
+{
+  "name": "Praia",
+  "title": "Praia e Píer de Vila Yacanto",
+  "width": 24,
+  "height": 16,
+  "portals": [
+    {
+      "x": 12,
+      "y": 0,
+      "targetScene": "Vila",
+      "targetX": 12,
+      "targetY": 14,
+      "label": "^ Voltar para Vila"
+    }
+  ]
+}

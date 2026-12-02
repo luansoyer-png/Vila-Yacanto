@@ -1,0 +1,16 @@
+{
+  "name": "Casa",
+  "title": "Interior da Casa da Fazenda",
+  "width": 14,
+  "height": 12,
+  "portals": [
+    {
+      "x": 7,
+      "y": 11,
+      "targetScene": "Fazenda",
+      "targetX": 5,
+      "targetY": 5,
+      "label": "Sair para a Fazenda"
+    }
+  ]
+}

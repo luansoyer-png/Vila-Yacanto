@@ -1,0 +1,8 @@
+{
+  "ValidationEndpointUrl": "",
+  "PurchaseUrl": "",
+  "SpreadsheetId": "1SVJYescj9Hriy6kCXpIZF0NvOkMc42pwyCxDl4TxLYg",
+  "RequestTimeoutSeconds": 15,
+  "MaxClientAttemptsPerMinute": 6,
+  "OfflineGraceMinutes": 0
+}

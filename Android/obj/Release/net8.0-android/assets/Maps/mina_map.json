@@ -1,0 +1,16 @@
+{
+  "name": "Mina",
+  "title": "Mina Subterrânea de Yacanto",
+  "width": 20,
+  "height": 14,
+  "portals": [
+    {
+      "x": 10,
+      "y": 1,
+      "targetScene": "Montanha",
+      "targetX": 16,
+      "targetY": 4,
+      "label": "Subir para a Superfície"
+    }
+  ]
+}

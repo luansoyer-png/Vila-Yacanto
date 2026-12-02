@@ -1,0 +1,32 @@
+{
+  "name": "Vila",
+  "title": "Praça Central de Vila Yacanto",
+  "width": 24,
+  "height": 16,
+  "portals": [
+    {
+      "x": 0,
+      "y": 8,
+      "targetScene": "Fazenda",
+      "targetX": 22,
+      "targetY": 8,
+      "label": "<- Voltar para Fazenda"
+    },
+    {
+      "x": 12,
+      "y": 0,
+      "targetScene": "Montanha",
+      "targetX": 12,
+      "targetY": 14,
+      "label": "^ Ir para Montanha"
+    },
+    {
+      "x": 12,
+      "y": 15,
+      "targetScene": "Praia",
+      "targetX": 12,
+      "targetY": 1,
+      "label": "v Descer para Praia"
+    }
+  ]
+}

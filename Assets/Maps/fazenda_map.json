@@ -1,0 +1,32 @@
+{
+  "name": "Fazenda",
+  "title": "Fazenda Recanto do Vale",
+  "width": 24,
+  "height": 16,
+  "portals": [
+    {
+      "x": 5,
+      "y": 4,
+      "targetScene": "Casa",
+      "targetX": 7,
+      "targetY": 10,
+      "label": "Entrar na Casa"
+    },
+    {
+      "x": 23,
+      "y": 8,
+      "targetScene": "Vila",
+      "targetX": 1,
+      "targetY": 8,
+      "label": "Ir para Vila Yacanto ->"
+    },
+    {
+      "x": 12,
+      "y": 0,
+      "targetScene": "Montanha",
+      "targetX": 12,
+      "targetY": 14,
+      "label": "^ Subir para Montanha"
+    }
+  ]
+}

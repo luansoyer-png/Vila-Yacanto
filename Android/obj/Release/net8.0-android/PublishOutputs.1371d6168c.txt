@@ -1,0 +1,3 @@
+C:\Users\luanm\.vy_proj\Android\bin\Release\net8.0-android\publish\com.vilayacanto.game-Signed.apk
+C:\Users\luanm\.vy_proj\Android\bin\Release\net8.0-android\publish\com.vilayacanto.game.apk
+C:\Users\luanm\.vy_proj\Android\bin\Release\net8.0-android\publish\_Microsoft.Android.Resource.Designer.dll

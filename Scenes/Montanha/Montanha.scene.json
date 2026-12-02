@@ -1,0 +1,24 @@
+{
+  "name": "Montanha",
+  "title": "Serras de Yacanto & Entrada da Mina",
+  "width": 24,
+  "height": 16,
+  "portals": [
+    {
+      "x": 12,
+      "y": 15,
+      "targetScene": "Fazenda",
+      "targetX": 12,
+      "targetY": 1,
+      "label": "v Voltar para Fazenda"
+    },
+    {
+      "x": 16,
+      "y": 3,
+      "targetScene": "Mina",
+      "targetX": 10,
+      "targetY": 2,
+      "label": "Entrar na Mina Subterrânea"
+    }
+  ]
+}

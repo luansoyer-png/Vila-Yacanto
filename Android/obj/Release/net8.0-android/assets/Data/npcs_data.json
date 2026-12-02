@@ -1,0 +1,62 @@
+[
+  {
+    "id": "NPC_01_Ferreiro",
+    "name": "Bastião (Ferreiro)",
+    "biome": "Vila",
+    "x": 18,
+    "y": 7,
+    "role": "Blacksmith",
+    "dialogues": [
+      "Bem-vindo à Forja de Yacanto! Traga minérios da mina e moedas para aprimorar suas ferramentas.",
+      "Uma picareta de cobre ou ferro quebra rochas na metade do tempo e economiza seu suor!"
+    ]
+  },
+  {
+    "id": "NPC_02_Prefeito",
+    "name": "Dom Ramiro (Prefeito)",
+    "biome": "Vila",
+    "x": 12,
+    "y": 10,
+    "role": "Mayor",
+    "dialogues": [
+      "Olá, jovem fazendeiro! Seu avô tinha muito orgulho desta fazenda em Vila Yacanto.",
+      "Converse com os moradores, plante na sua terra e explore a Montanha ao norte e a Praia ao sul!"
+    ]
+  },
+  {
+    "id": "NPC_03_Vendedora",
+    "name": "Helena (Armazém & Sementes)",
+    "biome": "Vila",
+    "x": 6,
+    "y": 7,
+    "role": "Merchant",
+    "dialogues": [
+      "Seja bem-vindo ao Armazém da Vila! Tenho sementes frescas de Nabo, Tomate, Milho e Abóbora!",
+      "Pressione [L] ou clique na Loja para comprar sementes ou vender sua colheita na hora!"
+    ]
+  },
+  {
+    "id": "NPC_04_Pescador",
+    "name": "Velho Mateus (Pescador)",
+    "biome": "Praia",
+    "x": 13,
+    "y": 11,
+    "role": "Fisherman",
+    "dialogues": [
+      "Ahoy! O mar de Yacanto está cheio de robalos hoje. Use sua Vara de Pesca na beira da água!",
+      "Conchas marinhas aparecem na areia toda manhã. Você pode vendê-las na caixa de remessa!"
+    ]
+  },
+  {
+    "id": "NPC_05_Mineiro",
+    "name": "Gael (Explorador da Mina)",
+    "biome": "Montanha",
+    "x": 14,
+    "y": 6,
+    "role": "Miner",
+    "dialogues": [
+      "A entrada da Mina Subterrânea fica logo ali na encosta. Quebre rochas para achar a escada de descida!",
+      "Quanto mais fundo você descer na mina, mais veios de Ferro e Ouro encontrará!"
+    ]
+  }
+]

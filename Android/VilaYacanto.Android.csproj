@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-android</TargetFramework>
+    <SupportedOSPlatformVersion>24</SupportedOSPlatformVersion>
+    <OutputType>Exe</OutputType>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <ApplicationId>com.vilayacanto.game</ApplicationId>
+    <ApplicationVersion>36</ApplicationVersion>
+    <ApplicationDisplayVersion>4.1.0</ApplicationDisplayVersion>
+    <AndroidPackageFormat>apk</AndroidPackageFormat>
+    <AndroidUseAapt2>true</AndroidUseAapt2>
+    <AndroidCreatePackagePerAbi>false</AndroidCreatePackagePerAbi>
+    <RuntimeIdentifiers>android-arm64;android-arm</RuntimeIdentifiers>
+    <EmbedAssembliesIntoApk>true</EmbedAssembliesIntoApk>
+    <AndroidManifest>AndroidManifest.xml</AndroidManifest>
+    <DefineConstants>$(DefineConstants);ANDROID</DefineConstants>
+    <NoWarn>CS0168;CS0219;CS0414;CS0618;CS0649;CA1416;CA1422</NoWarn>
+  </PropertyGroup>
+
+  <!-- Compile ALL original Vila Yacanto C# scripts directly into the native Android APK -->
+  <ItemGroup>
+    <Compile Include="..\Scripts\**\*.cs" Link="Scripts\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <!-- Bundle ALL game assets (sprites, sounds, musicadia.mp3, musicanoite.mp3, recipes.json) inside the single APK -->
+  <ItemGroup>
+    <AndroidAsset Include="..\Assets\**\*" Link="Assets\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

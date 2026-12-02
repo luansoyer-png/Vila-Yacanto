@@ -1,0 +1,6 @@
+adaptive-icon;obj\Release\net8.0-android\res\mipmap-anydpi-v26\ic_launcher_round.xml
+adaptive-icon;obj\Release\net8.0-android\res\mipmap-anydpi-v26\ic_launcher.xml
+background;obj\Release\net8.0-android\res\mipmap-anydpi-v26\ic_launcher_round.xml
+background;obj\Release\net8.0-android\res\mipmap-anydpi-v26\ic_launcher.xml
+foreground;obj\Release\net8.0-android\res\mipmap-anydpi-v26\ic_launcher_round.xml
+foreground;obj\Release\net8.0-android\res\mipmap-anydpi-v26\ic_launcher.xml
